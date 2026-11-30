@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-047810,한국항공우주,20261127,"+40,291",23.57%,"-9,728","-31,192","103,500","4,600","{'code': '2', 'text': '상승', 'name': 'RISING'}","216,746"
+047810,한국항공우주,20261127,"+40,291",23.58%,"-9,728","-31,192","103,500","4,600","{'code': '2', 'text': '상승', 'name': 'RISING'}","216,746"
 047810,한국항공우주,20261126,"-41,563",23.53%,"+50,595","-9,106","99,500","1,400","{'code': '2', 'text': '상승', 'name': 'RISING'}","173,754"
 047810,한국항공우주,20261125,"-13,155",23.57%,"+22,360","-9,234","96,700","-3,100","{'code': '5', 'text': '하락', 'name': 'FALLING'}","180,502"
 047810,한국항공우주,20261124,"-11,441",23.65%,"+41,883","-31,411","96,400","3,300","{'code': '2', 'text': '상승', 'name': 'RISING'}","220,943"
