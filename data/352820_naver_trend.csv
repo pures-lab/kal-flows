@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-352820,하이브,20261130,"-18,512",18.39%,"+5,534","+13,480","190,400","1,800","{'code': '2', 'text': '상승', 'name': 'RISING'}","267,746"
+352820,하이브,20261130,"-18,512",18.36%,"+5,534","+13,480","190,400","1,800","{'code': '2', 'text': '상승', 'name': 'RISING'}","269,938"
 352820,하이브,20261127,"-6,944",18.43%,"+36,789","-31,806","189,000","3,300","{'code': '2', 'text': '상승', 'name': 'RISING'}","218,730"
 352820,하이브,20261126,"-64,403",18.48%,"+135,618","-73,242","187,900","11,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","332,204"
 352820,하이브,20261125,"-9,192",18.70%,"+69,311","-59,511","173,500",700,"{'code': '2', 'text': '상승', 'name': 'RISING'}","264,464"

@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-361610,SK아이이테크놀로지,20261130,"-53,361",5.76%,"+4,078","+49,283","11,360",80,"{'code': '2', 'text': '상승', 'name': 'RISING'}","268,292"
+361610,SK아이이테크놀로지,20261130,"-53,361",5.73%,"+4,078","+49,283","11,360",80,"{'code': '2', 'text': '상승', 'name': 'RISING'}","268,292"
 361610,SK아이이테크놀로지,20261127,"+7,058",5.83%,"+23,603","-30,961","11,250",480,"{'code': '2', 'text': '상승', 'name': 'RISING'}","227,630"
 361610,SK아이이테크놀로지,20261126,"-10,880",5.80%,"+100,771","-90,241","10,710",300,"{'code': '2', 'text': '상승', 'name': 'RISING'}","393,293"
 361610,SK아이이테크놀로지,20261125,"-40,514",5.80%,"-136,503","+174,316","10,640",-80,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","1,059,924"

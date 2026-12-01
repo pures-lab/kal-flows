@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-000150,두산,20261130,"-14,127",19.94%,"+42,600","-32,355","637,000","70,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","176,539"
+000150,두산,20261130,"-14,127",19.88%,"+42,600","-32,355","637,000","70,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","180,764"
 000150,두산,20261127,"+6,005",20.04%,"+11,000","-16,758","569,000","37,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","92,584"
 000150,두산,20261126,+72,20.02%,"+3,695","-4,035","534,000","8,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","94,873"
 000150,두산,20261125,"-29,916",20.25%,"-34,138","+62,810","517,000","-103,000","{'code': '5', 'text': '하락', 'name': 'FALLING'}","149,559"

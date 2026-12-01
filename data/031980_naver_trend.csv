@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-031980,피에스케이홀딩스,20261130,"-46,035",5.76%,"+48,016","-5,466","148,500","14,600","{'code': '2', 'text': '상승', 'name': 'RISING'}","174,574"
+031980,피에스케이홀딩스,20261130,"-46,035",5.77%,"+48,016","-5,466","148,500","14,600","{'code': '2', 'text': '상승', 'name': 'RISING'}","174,574"
 031980,피에스케이홀딩스,20261127,"-18,736",5.97%,"+43,267","-25,507","133,600","16,400","{'code': '2', 'text': '상승', 'name': 'RISING'}","186,552"
 031980,피에스케이홀딩스,20261126,"+11,658",6.01%,"-22,242","+11,434","116,800","-1,500","{'code': '5', 'text': '하락', 'name': 'FALLING'}","147,368"
 031980,피에스케이홀딩스,20261125,"+58,209",6.02%,"-75,939","+17,939","115,000","-14,600","{'code': '5', 'text': '하락', 'name': 'FALLING'}","164,364"
