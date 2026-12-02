@@ -3,17 +3,17 @@
   "itemCode": "021240",
   "bizdate": "20261201",
   "foreignerPureBuyQuant": "+63,707",
-  "foreignerHoldRatio": "53.31%",
+  "foreignerHoldRatio": "53.37%",
   "organPureBuyQuant": "-106,365",
   "individualPureBuyQuant": "+2,713",
-  "closePrice": "98,300",
-  "compareToPreviousClosePrice": "-900",
+  "closePrice": "98,000",
+  "compareToPreviousClosePrice": "-1,200",
   "compareToPreviousPrice": {
    "code": "5",
    "text": "하락",
    "name": "FALLING"
   },
-  "accumulatedTradingVolume": "206,565"
+  "accumulatedTradingVolume": "252,086"
  },
  {
   "itemCode": "021240",

@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-033780,KT&G,20261201,"+28,517",49.42%,"-89,644","+60,394","172,400","-1,500","{'code': '5', 'text': '하락', 'name': 'FALLING'}","484,253"
+033780,KT&G,20261201,"+28,517",49.41%,"-89,644","+60,394","172,400","-1,500","{'code': '5', 'text': '하락', 'name': 'FALLING'}","484,253"
 033780,KT&G,20261130,"-69,782",49.39%,"-31,345","+49,407","174,500","-1,700","{'code': '5', 'text': '하락', 'name': 'FALLING'}","589,566"
 033780,KT&G,20261127,"-73,762",49.48%,"-46,817","+39,632","176,600","-2,900","{'code': '5', 'text': '하락', 'name': 'FALLING'}","363,638"
 033780,KT&G,20261126,"-137,988",49.57%,"+42,415","+15,789","179,700","-3,500","{'code': '5', 'text': '하락', 'name': 'FALLING'}","578,977"

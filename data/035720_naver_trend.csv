@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-035720,카카오,20261201,"-41,516",28.65%,"-187,752","+226,208","30,950",-550,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","1,336,723"
+035720,카카오,20261201,"-41,516",28.64%,"-187,752","+226,208","30,950",-550,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","1,336,723"
 035720,카카오,20261130,"-21,344",28.66%,"-198,881","+216,799","31,450",400,"{'code': '2', 'text': '상승', 'name': 'RISING'}","1,891,770"
 035720,카카오,20261127,"+255,572",28.61%,"-30,815","-215,995","31,300","1,100","{'code': '2', 'text': '상승', 'name': 'RISING'}","894,568"
 035720,카카오,20261126,"-88,798",28.55%,"+50,777","+39,078","30,150",-850,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","634,357"

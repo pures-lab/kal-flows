@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-271560,오리온,20261201,-695,38.41%,"-18,795","+15,922","112,500",-400,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","74,545"
+271560,오리온,20261201,-695,38.39%,"-18,795","+15,922","112,500",-400,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","74,545"
 271560,오리온,20261130,"-7,145",38.41%,"-14,428","+20,114","113,000","-1,900","{'code': '5', 'text': '하락', 'name': 'FALLING'}","111,614"
 271560,오리온,20261127,"-11,609",38.44%,"-8,523","+20,571","115,000","-4,200","{'code': '5', 'text': '하락', 'name': 'FALLING'}","87,987"
 271560,오리온,20261126,"-22,269",38.47%,"+23,207","-1,792","119,900",0,"{'code': '3', 'text': '보합', 'name': 'UNCHANGED'}","77,513"

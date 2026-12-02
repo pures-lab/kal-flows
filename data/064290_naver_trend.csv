@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-064290,인텍플러스,20261201,"-27,508",4.04%,"+77,396","-46,950","44,450","3,450","{'code': '2', 'text': '상승', 'name': 'RISING'}","535,847"
+064290,인텍플러스,20261201,"-27,508",4.08%,"+77,396","-46,950","44,450","3,450","{'code': '2', 'text': '상승', 'name': 'RISING'}","535,847"
 064290,인텍플러스,20261130,"-29,912",4.25%,"+124,224","-93,395","41,050","4,500","{'code': '2', 'text': '상승', 'name': 'RISING'}","454,487"
 064290,인텍플러스,20261127,"-12,281",4.44%,"-48,115","+62,067","36,500",950,"{'code': '2', 'text': '상승', 'name': 'RISING'}","367,706"
 064290,인텍플러스,20261126,"-2,603",4.54%,"+59,954","-39,926","35,650",700,"{'code': '2', 'text': '상승', 'name': 'RISING'}","333,514"

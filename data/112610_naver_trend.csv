@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-112610,씨에스윈드,20261201,"-1,246",15.12%,"+13,873","-10,283","42,050","1,600","{'code': '2', 'text': '상승', 'name': 'RISING'}","304,929"
+112610,씨에스윈드,20261201,"-1,246",15.20%,"+13,873","-10,283","42,050","1,600","{'code': '2', 'text': '상승', 'name': 'RISING'}","304,929"
 112610,씨에스윈드,20261130,"-49,480",15.12%,"-29,706","+81,699","40,900",250,"{'code': '2', 'text': '상승', 'name': 'RISING'}","304,138"
 112610,씨에스윈드,20261127,"+31,044",15.29%,"-32,929","+1,833","40,700","1,600","{'code': '2', 'text': '상승', 'name': 'RISING'}","178,748"
 112610,씨에스윈드,20261126,"-21,620",15.17%,"-5,824","+24,766","39,250",200,"{'code': '2', 'text': '상승', 'name': 'RISING'}","164,303"

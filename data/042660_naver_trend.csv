@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-042660,한화오션,20261201,"-68,095",10.47%,"+163,536","-94,140","48,700","2,300","{'code': '2', 'text': '상승', 'name': 'RISING'}","939,091"
+042660,한화오션,20261201,"-68,095",10.41%,"+163,536","-94,140","48,700","2,300","{'code': '2', 'text': '상승', 'name': 'RISING'}","939,091"
 042660,한화오션,20261130,"+58,169",10.49%,"+36,510","-92,958","46,550","1,900","{'code': '2', 'text': '상승', 'name': 'RISING'}","815,751"
 042660,한화오션,20261127,"+138,627",10.48%,"+182,211","-321,381","44,350","2,950","{'code': '2', 'text': '상승', 'name': 'RISING'}","859,673"
 042660,한화오션,20261126,"-51,912",10.42%,"-34,977","+79,985","41,450","-1,000","{'code': '5', 'text': '하락', 'name': 'FALLING'}","554,926"
