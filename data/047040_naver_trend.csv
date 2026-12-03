@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-047040,대우건설,20261202,"+351,112",10.70%,"-293,778","-97,712","11,300",-220,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","4,205,538"
+047040,대우건설,20261202,"+351,112",10.72%,"-293,778","-97,712","11,300",-220,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","4,205,538"
 047040,대우건설,20261201,"+296,630",10.62%,"+460,547","-707,492","11,670",550,"{'code': '2', 'text': '상승', 'name': 'RISING'}","4,639,213"
 047040,대우건설,20261130,"+215,586",10.57%,"+61,230","-333,107","11,100",700,"{'code': '2', 'text': '상승', 'name': 'RISING'}","3,958,524"
 047040,대우건설,20261127,"+1,001,552",10.53%,"+9,498","-1,004,006","10,460",670,"{'code': '2', 'text': '상승', 'name': 'RISING'}","2,695,418"

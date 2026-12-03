@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-009830,한화솔루션,20261202,"+61,219",10.77%,"+436,342","-494,438","22,850",600,"{'code': '2', 'text': '상승', 'name': 'RISING'}","3,029,153"
+009830,한화솔루션,20261202,"+61,219",10.78%,"+436,342","-494,438","22,850",600,"{'code': '2', 'text': '상승', 'name': 'RISING'}","3,054,447"
 009830,한화솔루션,20261201,"+212,142",10.75%,"+290,483","-468,059","22,850","1,150","{'code': '2', 'text': '상승', 'name': 'RISING'}","2,517,848"
 009830,한화솔루션,20261130,"+147,887",10.44%,"+76,492","-257,879","21,850","1,150","{'code': '2', 'text': '상승', 'name': 'RISING'}","2,534,638"
 009830,한화솔루션,20261127,"+529,635",10.38%,"+183,306","-694,023","20,750","1,640","{'code': '2', 'text': '상승', 'name': 'RISING'}","2,476,848"

@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-278470,에이피알,20261202,"+5,067",38.74%,"+5,024","-8,539","330,500","3,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","237,811"
+278470,에이피알,20261202,"+5,067",38.63%,"+5,024","-8,539","330,500","3,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","237,811"
 278470,에이피알,20261201,"+1,412",38.73%,"+68,998","-69,129","328,500","22,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","509,030"
 278470,에이피알,20261130,"+29,855",38.74%,-941,"-28,349","307,000","7,500","{'code': '2', 'text': '상승', 'name': 'RISING'}","410,129"
 278470,에이피알,20261127,"-257,480",38.66%,"+59,638","+189,500","299,500","1,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","764,976"
