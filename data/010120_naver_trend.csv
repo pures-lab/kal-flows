@@ -1,4 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
+010120,LS ELECTRIC,20261203,"-48,508",18.67%,"+270,909","-210,090","173,200","21,500","{'code': '2', 'text': '상승', 'name': 'RISING'}","1,692,880"
 010120,LS ELECTRIC,20261202,"-71,414",18.70%,"+146,379","-71,502","149,900","8,600","{'code': '2', 'text': '상승', 'name': 'RISING'}","1,246,604"
 010120,LS ELECTRIC,20261201,"-43,779",18.80%,"+189,390","-151,690","143,700","12,100","{'code': '2', 'text': '상승', 'name': 'RISING'}","1,088,792"
 010120,LS ELECTRIC,20261130,"+71,021",18.81%,"+17,433","-87,503","131,800","10,100","{'code': '2', 'text': '상승', 'name': 'RISING'}","924,692"
@@ -58,4 +59,3 @@
 010120,LS ELECTRIC,20260909,"+219,206",18.70%,"+55,532","-272,297","211,500","11,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","535,579"
 010120,LS ELECTRIC,20260908,"+42,111",18.49%,"-74,206","+34,225","200,500","-6,500","{'code': '5', 'text': '하락', 'name': 'FALLING'}","381,764"
 010120,LS ELECTRIC,20260907,"+113,221",18.48%,"+112,765","-226,785","207,000","11,700","{'code': '2', 'text': '상승', 'name': 'RISING'}","412,578"
-010120,LS ELECTRIC,20260904,"-4,759",18.35%,"+1,846","+4,404","195,300","3,200","{'code': '2', 'text': '상승', 'name': 'RISING'}","425,547"
