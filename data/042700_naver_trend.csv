@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-042700,한미반도체,20261203,"-2,950",7.82%,"+113,290","-108,158","182,500","6,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","522,674"
+042700,한미반도체,20261203,"-2,950",7.93%,"+113,290","-108,158","182,500","6,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","522,674"
 042700,한미반도체,20261202,"-11,983",7.82%,"-29,361","+40,548","171,900","-1,500","{'code': '5', 'text': '하락', 'name': 'FALLING'}","619,928"
 042700,한미반도체,20261201,"+66,489",7.75%,"+79,900","-146,622","175,800","7,900","{'code': '2', 'text': '상승', 'name': 'RISING'}","750,670"
 042700,한미반도체,20261130,"-39,080",7.61%,"-16,317","+55,798","168,400","7,200","{'code': '2', 'text': '상승', 'name': 'RISING'}","901,490"

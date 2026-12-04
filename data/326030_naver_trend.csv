@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-326030,SK바이오팜,20261203,"-35,982",10.43%,"-10,289","+24,028","92,400",-200,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","198,325"
+326030,SK바이오팜,20261203,"-35,982",10.39%,"-10,289","+24,028","92,400",-200,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","198,325"
 326030,SK바이오팜,20261202,"-21,581",10.47%,"+15,484","+8,249","93,400",900,"{'code': '2', 'text': '상승', 'name': 'RISING'}","173,572"
 326030,SK바이오팜,20261201,"-18,345",10.57%,"-18,755","+38,191","93,100","-3,500","{'code': '5', 'text': '하락', 'name': 'FALLING'}","279,095"
 326030,SK바이오팜,20261130,"-57,984",10.60%,"+52,568","-8,873","97,200",-300,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","305,752"

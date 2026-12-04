@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-092870,엑시콘,20261203,"-22,067",6.57%,"+27,433","-10,763","62,600",200,"{'code': '2', 'text': '상승', 'name': 'RISING'}","363,488"
+092870,엑시콘,20261203,"-22,067",6.55%,"+27,433","-10,763","62,600",200,"{'code': '2', 'text': '상승', 'name': 'RISING'}","363,488"
 092870,엑시콘,20261202,"-7,380",6.73%,"+60,728","-53,965","60,600",-900,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","322,336"
 092870,엑시콘,20261201,"+42,826",6.79%,"+47,565","-80,645","62,700",800,"{'code': '2', 'text': '상승', 'name': 'RISING'}","376,143"
 092870,엑시콘,20261130,"+50,394",6.38%,"+81,821","-126,830","62,000","9,600","{'code': '2', 'text': '상승', 'name': 'RISING'}","529,646"
