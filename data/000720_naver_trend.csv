@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-000720,현대건설,20261204,"+68,898",26.58%,"-33,589","-34,822","81,200","-2,600","{'code': '5', 'text': '하락', 'name': 'FALLING'}","482,007"
+000720,현대건설,20261204,"+68,898",26.59%,"-33,589","-34,822","81,200","-2,600","{'code': '5', 'text': '하락', 'name': 'FALLING'}","482,007"
 000720,현대건설,20261203,"+44,521",26.52%,"+120,725","-168,994","83,800","6,900","{'code': '2', 'text': '상승', 'name': 'RISING'}","597,343"
 000720,현대건설,20261202,"+25,107",26.63%,"-11,495","-11,779","75,500","-1,100","{'code': '5', 'text': '하락', 'name': 'FALLING'}","333,355"
 000720,현대건설,20261201,"+16,583",26.60%,"-4,227","-14,141","77,300","1,700","{'code': '2', 'text': '상승', 'name': 'RISING'}","365,854"

@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-028300,HLB,20261204,"-26,251",12.83%,"-171,659","+195,565","28,800","-1,400","{'code': '5', 'text': '하락', 'name': 'FALLING'}","529,577"
+028300,HLB,20261204,"-26,251",13.05%,"-171,659","+195,565","28,800","-1,400","{'code': '5', 'text': '하락', 'name': 'FALLING'}","529,577"
 028300,HLB,20261203,"+100,834",12.85%,"+25,615","-127,057","30,100",750,"{'code': '2', 'text': '상승', 'name': 'RISING'}","387,101"
 028300,HLB,20261202,"+1,659",12.73%,"-120,208","+116,038","29,250",-600,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","416,818"
 028300,HLB,20261201,"+29,703",12.78%,"-135,286","+106,854","30,000",-200,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","460,561"

@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-028260,삼성물산,20261204,"-3,134",30.26%,"+28,928","-23,346","292,500","-10,500","{'code': '5', 'text': '하락', 'name': 'FALLING'}","288,737"
+028260,삼성물산,20261204,"-3,134",30.25%,"+28,928","-23,346","292,500","-10,500","{'code': '5', 'text': '하락', 'name': 'FALLING'}","298,728"
 028260,삼성물산,20261203,"+14,527",30.26%,"+15,447","-27,316","301,500","12,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","271,574"
 028260,삼성물산,20261202,"-20,768",30.24%,"+46,682","-26,076","287,000","3,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","307,299"
 028260,삼성물산,20261201,"-5,871",30.32%,"+28,938","-22,093","286,500","10,500","{'code': '2', 'text': '상승', 'name': 'RISING'}","313,562"

@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-055550,신한지주,20261204,"-92,240",61.65%,"+173,228","-81,152","87,700",-200,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","815,492"
+055550,신한지주,20261204,"-92,240",61.65%,"+173,228","-81,152","87,700",-200,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","902,349"
 055550,신한지주,20261203,"-55,380",61.67%,"-10,667","+57,127","87,500",0,"{'code': '3', 'text': '보합', 'name': 'UNCHANGED'}","767,564"
 055550,신한지주,20261202,"-49,743",61.68%,"+8,757","+54,801","87,900",400,"{'code': '2', 'text': '상승', 'name': 'RISING'}","607,283"
 055550,신한지주,20261201,"+21,139",61.69%,"-33,310","+10,726","87,700","2,300","{'code': '2', 'text': '상승', 'name': 'RISING'}","930,029"

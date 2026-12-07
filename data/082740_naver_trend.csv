@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-082740,한화엔진,20261204,"-19,965",16.60%,"-38,289","+59,561","26,250","-2,450","{'code': '5', 'text': '하락', 'name': 'FALLING'}","674,033"
+082740,한화엔진,20261204,"-19,965",16.57%,"-38,289","+59,561","26,250","-2,450","{'code': '5', 'text': '하락', 'name': 'FALLING'}","674,033"
 082740,한화엔진,20261203,"-83,058",16.62%,"+152,014","-70,080","28,850","1,750","{'code': '2', 'text': '상승', 'name': 'RISING'}","593,403"
 082740,한화엔진,20261202,"-117,492",16.73%,"+175,157","-56,585","26,900",550,"{'code': '2', 'text': '상승', 'name': 'RISING'}","630,709"
 082740,한화엔진,20261201,"-123,668",16.87%,"+233,448","-113,790","26,850","1,800","{'code': '2', 'text': '상승', 'name': 'RISING'}","931,625"

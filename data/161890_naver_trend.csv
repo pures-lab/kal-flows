@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-161890,한국콜마,20261204,"+32,967",40.55%,"-25,922","-5,497","136,100","-5,400","{'code': '5', 'text': '하락', 'name': 'FALLING'}","141,103"
+161890,한국콜마,20261204,"+32,967",40.62%,"-25,922","-5,497","136,100","-5,400","{'code': '5', 'text': '하락', 'name': 'FALLING'}","141,103"
 161890,한국콜마,20261203,"+3,655",40.41%,"+25,786","-29,428","141,500",600,"{'code': '2', 'text': '상승', 'name': 'RISING'}","160,057"
 161890,한국콜마,20261202,"+8,217",40.36%,"-4,703","-2,884","142,500","4,600","{'code': '2', 'text': '상승', 'name': 'RISING'}","161,620"
 161890,한국콜마,20261201,"+9,633",40.33%,"+26,649","-36,610","139,100","9,100","{'code': '2', 'text': '상승', 'name': 'RISING'}","280,055"

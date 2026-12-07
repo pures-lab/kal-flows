@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-030530,원익홀딩스,20261204,"-226,606",4.48%,"-253,706","+477,923","28,450","-2,900","{'code': '5', 'text': '하락', 'name': 'FALLING'}","3,075,144"
+030530,원익홀딩스,20261204,"-226,606",4.51%,"-253,706","+477,923","28,450","-2,900","{'code': '5', 'text': '하락', 'name': 'FALLING'}","3,120,698"
 030530,원익홀딩스,20261203,"-5,193",4.77%,"-62,452","+63,975","31,400",650,"{'code': '2', 'text': '상승', 'name': 'RISING'}","2,900,653"
 030530,원익홀딩스,20261202,"-21,234",4.79%,"-324,892","+358,569","30,200","-3,150","{'code': '5', 'text': '하락', 'name': 'FALLING'}","4,906,312"
 030530,원익홀딩스,20261201,"+24,470",4.82%,"+65,115","-98,424","33,500",450,"{'code': '2', 'text': '상승', 'name': 'RISING'}","5,191,258"

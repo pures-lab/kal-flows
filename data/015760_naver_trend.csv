@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-015760,한국전력,20261204,"-379,821",20.07%,"-160,161","+553,525","25,650","-1,200","{'code': '5', 'text': '하락', 'name': 'FALLING'}","1,752,401"
+015760,한국전력,20261204,"-379,821",20.04%,"-160,161","+553,525","25,650","-1,200","{'code': '5', 'text': '하락', 'name': 'FALLING'}","1,783,199"
 015760,한국전력,20261203,"-12,272",20.13%,"+166,042","-152,860","26,800",550,"{'code': '2', 'text': '상승', 'name': 'RISING'}","1,924,927"
 015760,한국전력,20261202,"-77,891",20.10%,"-311,925","+391,241","26,150",-600,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","1,926,357"
 015760,한국전력,20261201,"+24,425",20.12%,"-101,900","+77,492","26,800",150,"{'code': '2', 'text': '상승', 'name': 'RISING'}","893,776"

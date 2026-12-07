@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-138040,메리츠금융지주,20261204,"+14,705",14.48%,"+9,591","-21,568","132,000","-2,800","{'code': '5', 'text': '하락', 'name': 'FALLING'}","249,768"
+138040,메리츠금융지주,20261204,"+14,705",14.49%,"+9,591","-21,568","132,000","-2,800","{'code': '5', 'text': '하락', 'name': 'FALLING'}","252,281"
 138040,메리츠금융지주,20261203,"+22,670",14.48%,"-20,293","-1,584","134,000","-1,900","{'code': '5', 'text': '하락', 'name': 'FALLING'}","167,365"
 138040,메리츠금융지주,20261202,"+28,536",14.47%,"+13,798","-39,420","135,500","2,200","{'code': '2', 'text': '상승', 'name': 'RISING'}","156,721"
 138040,메리츠금융지주,20261201,"+32,103",14.44%,"+12,609","-41,955","133,100","3,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","150,379"
