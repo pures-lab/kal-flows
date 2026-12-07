@@ -1,4 +1,4 @@
-run_at_kst=2026-12-07 20:05
+run_at_kst=2026-12-07 20:25
 [OK] 대한항공(003490) rows=60 last=20261204 -> data/003490_naver_trend.csv
 [OK] ohlcv 대한항공(003490) rows=300 20250912~20261207 -> data/003490_ohlcv.csv
 [OK] 한진칼(180640) rows=60 last=20261204 -> data/180640_naver_trend.csv
@@ -137,7 +137,7 @@ run_at_kst=2026-12-07 20:05
 [OK] ohlcv SK이터닉스(475150) rows=300 20250912~20261207 -> data/475150_ohlcv.csv
 [OK] 현대차(005380) rows=60 last=20261204 -> data/005380_naver_trend.csv
 [OK] ohlcv 현대차(005380) rows=300 20250912~20261207 -> data/005380_ohlcv.csv
-[OK] 기아(000270) rows=60 last=20261204 -> data/000270_naver_trend.csv
+[OK] 기아(000270) rows=60 last=20261207 -> data/000270_naver_trend.csv
 [OK] ohlcv 기아(000270) rows=300 20250912~20261207 -> data/000270_ohlcv.csv
 [OK] 현대모비스(012330) rows=60 last=20261204 -> data/012330_naver_trend.csv
 [OK] ohlcv 현대모비스(012330) rows=300 20250912~20261207 -> data/012330_ohlcv.csv
@@ -153,7 +153,7 @@ run_at_kst=2026-12-07 20:05
 [OK] ohlcv SK바이오팜(326030) rows=300 20250912~20261207 -> data/326030_ohlcv.csv
 [OK] 한미약품(128940) rows=60 last=20261204 -> data/128940_naver_trend.csv
 [OK] ohlcv 한미약품(128940) rows=300 20250912~20261207 -> data/128940_ohlcv.csv
-[OK] 유한양행(000100) rows=60 last=20261204 -> data/000100_naver_trend.csv
+[OK] 유한양행(000100) rows=60 last=20261207 -> data/000100_naver_trend.csv
 [OK] ohlcv 유한양행(000100) rows=300 20250912~20261207 -> data/000100_ohlcv.csv
 [OK] 알테오젠(196170) rows=60 last=20261204 -> data/196170_naver_trend.csv
 [OK] ohlcv 알테오젠(196170) rows=300 20250912~20261207 -> data/196170_ohlcv.csv
@@ -169,7 +169,7 @@ run_at_kst=2026-12-07 20:05
 [OK] ohlcv 하나금융지주(086790) rows=300 20250912~20261207 -> data/086790_ohlcv.csv
 [OK] 메리츠금융지주(138040) rows=60 last=20261204 -> data/138040_naver_trend.csv
 [OK] ohlcv 메리츠금융지주(138040) rows=300 20250912~20261207 -> data/138040_ohlcv.csv
-[OK] 삼성화재(000810) rows=60 last=20261204 -> data/000810_naver_trend.csv
+[OK] 삼성화재(000810) rows=60 last=20261207 -> data/000810_naver_trend.csv
 [OK] ohlcv 삼성화재(000810) rows=300 20250912~20261207 -> data/000810_ohlcv.csv
 [OK] 에이피알(278470) rows=60 last=20261204 -> data/278470_naver_trend.csv
 [OK] ohlcv 에이피알(278470) rows=300 20250912~20261207 -> data/278470_ohlcv.csv
@@ -179,7 +179,7 @@ run_at_kst=2026-12-07 20:05
 [OK] ohlcv 아모레퍼시픽(090430) rows=300 20250912~20261207 -> data/090430_ohlcv.csv
 [OK] 한국콜마(161890) rows=60 last=20261204 -> data/161890_naver_trend.csv
 [OK] ohlcv 한국콜마(161890) rows=300 20250912~20261207 -> data/161890_ohlcv.csv
-[OK] 삼양식품(003230) rows=60 last=20261204 -> data/003230_naver_trend.csv
+[OK] 삼양식품(003230) rows=60 last=20261207 -> data/003230_naver_trend.csv
 [OK] ohlcv 삼양식품(003230) rows=300 20250912~20261207 -> data/003230_ohlcv.csv
 [OK] CJ제일제당(097950) rows=60 last=20261204 -> data/097950_naver_trend.csv
 [OK] ohlcv CJ제일제당(097950) rows=300 20250912~20261207 -> data/097950_ohlcv.csv
@@ -189,19 +189,19 @@ run_at_kst=2026-12-07 20:05
 [OK] ohlcv KT&G(033780) rows=300 20250912~20261207 -> data/033780_ohlcv.csv
 [OK] 이마트(139480) rows=60 last=20261204 -> data/139480_naver_trend.csv
 [OK] ohlcv 이마트(139480) rows=300 20250912~20261207 -> data/139480_ohlcv.csv
-[OK] 신세계(004170) rows=60 last=20261204 -> data/004170_naver_trend.csv
+[OK] 신세계(004170) rows=60 last=20261207 -> data/004170_naver_trend.csv
 [OK] ohlcv 신세계(004170) rows=300 20250912~20261207 -> data/004170_ohlcv.csv
 [OK] 현대백화점(069960) rows=60 last=20261204 -> data/069960_naver_trend.csv
 [OK] ohlcv 현대백화점(069960) rows=300 20250912~20261207 -> data/069960_ohlcv.csv
 [OK] 대우건설(047040) rows=60 last=20261204 -> data/047040_naver_trend.csv
 [OK] ohlcv 대우건설(047040) rows=300 20250912~20261207 -> data/047040_ohlcv.csv
-[OK] 현대건설(000720) rows=60 last=20261204 -> data/000720_naver_trend.csv
+[OK] 현대건설(000720) rows=60 last=20261207 -> data/000720_naver_trend.csv
 [OK] ohlcv 현대건설(000720) rows=300 20250912~20261207 -> data/000720_ohlcv.csv
 [OK] 삼성E&A(028050) rows=60 last=20261204 -> data/028050_naver_trend.csv
 [OK] ohlcv 삼성E&A(028050) rows=300 20250912~20261207 -> data/028050_ohlcv.csv
 [OK] 두산밥캣(241560) rows=60 last=20261204 -> data/241560_naver_trend.csv
 [OK] ohlcv 두산밥캣(241560) rows=300 20250912~20261207 -> data/241560_ohlcv.csv
-[OK] 두산(000150) rows=60 last=20261204 -> data/000150_naver_trend.csv
+[OK] 두산(000150) rows=60 last=20261207 -> data/000150_naver_trend.csv
 [OK] ohlcv 두산(000150) rows=300 20250912~20261207 -> data/000150_ohlcv.csv
 [OK] 삼성물산(028260) rows=60 last=20261204 -> data/028260_naver_trend.csv
 [OK] ohlcv 삼성물산(028260) rows=300 20250912~20261207 -> data/028260_ohlcv.csv
