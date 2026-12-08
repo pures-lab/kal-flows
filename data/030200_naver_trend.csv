@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-030200,KT,20261207,"-19,268",48.02%,"+131,120","-114,525","45,350","1,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","584,202"
+030200,KT,20261207,"-19,268",48.03%,"+131,120","-114,525","45,350","1,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","634,260"
 030200,KT,20261204,"+64,079",48.02%,"+113,308","-175,138","44,650",650,"{'code': '2', 'text': '상승', 'name': 'RISING'}","800,555"
 030200,KT,20261203,"-520,269",48.00%,"+363,276","+154,327","44,100",0,"{'code': '3', 'text': '보합', 'name': 'UNCHANGED'}","936,773"
 030200,KT,20261202,"-35,673",48.23%,"-72,231","+110,157","44,100",500,"{'code': '2', 'text': '상승', 'name': 'RISING'}","455,104"

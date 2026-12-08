@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-023160,태광,20261207,"+3,156",17.63%,"+8,814","-11,282","23,300","1,250","{'code': '2', 'text': '상승', 'name': 'RISING'}","77,147"
+023160,태광,20261207,"+3,156",17.62%,"+8,814","-11,282","23,300","1,250","{'code': '2', 'text': '상승', 'name': 'RISING'}","77,147"
 023160,태광,20261204,"-53,177",17.61%,"+62,741","-11,816","22,300",-750,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","164,539"
 023160,태광,20261203,"+6,777",17.89%,"+81,439","-94,101","22,900","2,600","{'code': '2', 'text': '상승', 'name': 'RISING'}","342,865"
 023160,태광,20261202,"+20,316",17.71%,"-24,969","+4,753","20,300",-250,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","66,567"

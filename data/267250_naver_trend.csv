@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-267250,HD현대,20261207,"-188,783",26.31%,"+240,797","-51,451","147,100","18,800","{'code': '2', 'text': '상승', 'name': 'RISING'}","452,960"
+267250,HD현대,20261207,"-188,783",26.29%,"+240,797","-51,451","147,100","18,800","{'code': '2', 'text': '상승', 'name': 'RISING'}","452,960"
 267250,HD현대,20261204,"-10,559",26.54%,"+13,329","-3,140","129,500","-4,500","{'code': '5', 'text': '하락', 'name': 'FALLING'}","229,428"
 267250,HD현대,20261203,"-14,356",26.56%,"+13,185","+2,179","135,300","5,800","{'code': '2', 'text': '상승', 'name': 'RISING'}","228,504"
 267250,HD현대,20261202,"-36,407",26.63%,"+24,763","+11,365","129,800",100,"{'code': '2', 'text': '상승', 'name': 'RISING'}","245,661"

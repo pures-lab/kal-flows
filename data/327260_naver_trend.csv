@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-327260,RF머트리얼즈,20261207,"+63,634",3.95%,"+17,918","-70,250","27,400",-600,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","426,967"
+327260,RF머트리얼즈,20261207,"+63,634",3.96%,"+17,918","-70,250","27,400",-600,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","426,967"
 327260,RF머트리얼즈,20261204,"+95,539",3.60%,"+27,988","-113,875","28,000","-3,100","{'code': '5', 'text': '하락', 'name': 'FALLING'}","551,218"
 327260,RF머트리얼즈,20261203,"+53,694",3.07%,"+4,518","-45,522","31,100","1,400","{'code': '2', 'text': '상승', 'name': 'RISING'}","442,849"
 327260,RF머트리얼즈,20261202,+181,2.76%,"+14,623","-14,285","29,700","-1,000","{'code': '5', 'text': '하락', 'name': 'FALLING'}","736,636"

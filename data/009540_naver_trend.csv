@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-009540,HD한국조선해양,20261207,"+24,363",33.22%,"+13,148","-34,341","252,500","10,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","185,652"
+009540,HD한국조선해양,20261207,"+24,363",33.23%,"+13,148","-34,341","252,500","10,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","185,652"
 009540,HD한국조선해양,20261204,+227,33.19%,"+3,517","-3,681","243,500","-9,000","{'code': '5', 'text': '하락', 'name': 'FALLING'}","196,740"
 009540,HD한국조선해양,20261203,"-3,921",33.19%,"+14,780","-10,412","254,000","11,500","{'code': '2', 'text': '상승', 'name': 'RISING'}","178,916"
 009540,HD한국조선해양,20261202,"-4,728",33.38%,"+16,667","-11,718","242,000","2,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","163,309"
