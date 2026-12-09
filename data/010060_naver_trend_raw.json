@@ -1,6 +1,22 @@
 [
  {
   "itemCode": "010060",
+  "bizdate": "20261209",
+  "foreignerPureBuyQuant": "+14,216",
+  "foreignerHoldRatio": "14.63%",
+  "organPureBuyQuant": "-14,266",
+  "individualPureBuyQuant": "+618",
+  "closePrice": "182,200",
+  "compareToPreviousClosePrice": "-2,700",
+  "compareToPreviousPrice": {
+   "code": "5",
+   "text": "하락",
+   "name": "FALLING"
+  },
+  "accumulatedTradingVolume": "112,243"
+ },
+ {
+  "itemCode": "010060",
   "bizdate": "20261208",
   "foreignerPureBuyQuant": "+33,919",
   "foreignerHoldRatio": "14.55%",
@@ -942,21 +958,5 @@
    "name": "FALLING"
   },
   "accumulatedTradingVolume": "134,477"
- },
- {
-  "itemCode": "010060",
-  "bizdate": "20260910",
-  "foreignerPureBuyQuant": "+23,602",
-  "foreignerHoldRatio": "16.30%",
-  "organPureBuyQuant": "-47,696",
-  "individualPureBuyQuant": "+24,011",
-  "closePrice": "221,500",
-  "compareToPreviousClosePrice": "-5,000",
-  "compareToPreviousPrice": {
-   "code": "5",
-   "text": "하락",
-   "name": "FALLING"
-  },
-  "accumulatedTradingVolume": "206,570"
  }
 ]
