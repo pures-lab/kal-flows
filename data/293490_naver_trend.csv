@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-293490,카카오게임즈,20261208,"+1,960",5.32%,"+17,462","-18,827","12,330",60,"{'code': '2', 'text': '상승', 'name': 'RISING'}","228,326"
+293490,카카오게임즈,20261208,"+1,960",5.29%,"+17,462","-18,827","12,330",60,"{'code': '2', 'text': '상승', 'name': 'RISING'}","228,326"
 293490,카카오게임즈,20261207,"+50,486",5.32%,"+60,549","-111,535","12,200",320,"{'code': '2', 'text': '상승', 'name': 'RISING'}","301,046"
 293490,카카오게임즈,20261204,"+99,243",5.20%,"-128,706","+28,541","11,790",-410,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","364,801"
 293490,카카오게임즈,20261203,"+51,970",5.09%,"+24,454","-76,525","12,200",120,"{'code': '2', 'text': '상승', 'name': 'RISING'}","491,404"

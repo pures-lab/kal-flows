@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-489790,한화비전,20261208,"-112,397",24.45%,"+114,334","+1,219","43,800","1,800","{'code': '2', 'text': '상승', 'name': 'RISING'}","337,049"
+489790,한화비전,20261208,"-112,397",24.46%,"+114,334","+1,219","43,800","1,800","{'code': '2', 'text': '상승', 'name': 'RISING'}","337,049"
 489790,한화비전,20261207,"-110,140",24.68%,"+124,218","-11,900","42,400",-550,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","358,803"
 489790,한화비전,20261204,"+70,312",24.98%,"+3,497","-100,797","43,850",750,"{'code': '2', 'text': '상승', 'name': 'RISING'}","1,048,927"
 489790,한화비전,20261203,"+28,186",24.87%,"+134,176","-170,861","43,050","5,300","{'code': '2', 'text': '상승', 'name': 'RISING'}","506,522"

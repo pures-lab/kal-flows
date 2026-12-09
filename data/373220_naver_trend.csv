@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-373220,LG에너지솔루션,20261208,"-20,736",5.51%,"+78,865","-57,863","324,500","22,500","{'code': '2', 'text': '상승', 'name': 'RISING'}","407,994"
+373220,LG에너지솔루션,20261208,"-20,736",5.52%,"+78,865","-57,863","324,500","22,500","{'code': '2', 'text': '상승', 'name': 'RISING'}","407,994"
 373220,LG에너지솔루션,20261207,"+60,414",5.52%,"-80,478","+19,971","304,500","-6,000","{'code': '5', 'text': '하락', 'name': 'FALLING'}","334,895"
 373220,LG에너지솔루션,20261204,"+25,693",5.50%,"-20,787","-4,470","313,000","-13,500","{'code': '5', 'text': '하락', 'name': 'FALLING'}","302,640"
 373220,LG에너지솔루션,20261203,"-7,317",5.49%,"+7,057",-289,"325,500","6,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","234,097"

@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-000270,기아,20261208,"-65,200",38.77%,"+60,131","+5,269","100,200",200,"{'code': '2', 'text': '상승', 'name': 'RISING'}","664,396"
+000270,기아,20261208,"-65,200",38.78%,"+60,131","+5,269","100,200",200,"{'code': '2', 'text': '상승', 'name': 'RISING'}","983,264"
 000270,기아,20261207,"+62,940",38.79%,"+35,798","-97,372","100,200","2,300","{'code': '2', 'text': '상승', 'name': 'RISING'}","813,499"
 000270,기아,20261204,"+249,092",38.76%,"-105,656","-144,184","98,600",-400,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","1,468,409"
 000270,기아,20261203,"-51,377",38.70%,"+11,771","+41,038","98,700",500,"{'code': '2', 'text': '상승', 'name': 'RISING'}","848,617"

@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-161390,한국타이어앤테크놀로지,20261208,"+29,513",39.04%,"+29,427","-58,019","59,200","1,200","{'code': '2', 'text': '상승', 'name': 'RISING'}","231,767"
+161390,한국타이어앤테크놀로지,20261208,"+29,513",39.06%,"+29,427","-58,019","59,200","1,200","{'code': '2', 'text': '상승', 'name': 'RISING'}","231,767"
 161390,한국타이어앤테크놀로지,20261207,"+72,464",39.01%,"+2,530","-74,565","57,900","2,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","325,190"
 161390,한국타이어앤테크놀로지,20261204,"-15,638",38.93%,"+2,728","+13,038","56,200",-800,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","305,282"
 161390,한국타이어앤테크놀로지,20261203,"+1,630",38.93%,"-64,053","+60,824","57,200",100,"{'code': '2', 'text': '상승', 'name': 'RISING'}","346,209"

@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-005930,삼성전자,20261208,"-1,102,295",45.98%,"-56,744","+1,119,988","186,200",700,"{'code': '2', 'text': '상승', 'name': 'RISING'}","11,471,097"
+005930,삼성전자,20261208,"-1,102,295",45.99%,"-56,744","+1,119,988","186,200",700,"{'code': '2', 'text': '상승', 'name': 'RISING'}","12,428,867"
 005930,삼성전자,20261207,"-709,841",46.00%,"-219,065","+819,280","186,100","-2,700","{'code': '5', 'text': '하락', 'name': 'FALLING'}","15,903,784"
 005930,삼성전자,20261204,"-1,445,033",46.02%,"+1,871,819","-358,463","190,900","-10,100","{'code': '5', 'text': '하락', 'name': 'FALLING'}","26,210,588"
 005930,삼성전자,20261203,"+1,468,553",46.06%,"+1,366,556","-2,703,671","200,000","4,500","{'code': '2', 'text': '상승', 'name': 'RISING'}","14,065,306"

@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-241560,두산밥캣,20261208,+70,38.09%,"-5,516","+5,246","48,500",250,"{'code': '2', 'text': '상승', 'name': 'RISING'}","129,734"
+241560,두산밥캣,20261208,+70,38.08%,"-5,516","+5,246","48,500",250,"{'code': '2', 'text': '상승', 'name': 'RISING'}","129,734"
 241560,두산밥캣,20261207,"+11,263",38.09%,+916,"-11,979","48,550","1,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","140,442"
 241560,두산밥캣,20261204,"-32,574",38.07%,"+12,328","+19,759","47,950","-1,400","{'code': '5', 'text': '하락', 'name': 'FALLING'}","210,979"
 241560,두산밥캣,20261203,"+19,077",38.15%,+319,"-16,703","49,350",750,"{'code': '2', 'text': '상승', 'name': 'RISING'}","150,174"
