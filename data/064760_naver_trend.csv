@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-064760,티씨케이,20261209,"+1,355",68.65%,"-2,344","+1,020","174,200","-6,100","{'code': '5', 'text': '하락', 'name': 'FALLING'}","24,507"
+064760,티씨케이,20261209,"+1,355",68.64%,"-2,344","+1,020","174,200","-6,100","{'code': '5', 'text': '하락', 'name': 'FALLING'}","24,507"
 064760,티씨케이,20261208,"-3,384",68.64%,"+3,678",-294,"179,500","5,500","{'code': '2', 'text': '상승', 'name': 'RISING'}","32,637"
 064760,티씨케이,20261207,"+3,894",68.65%,"-3,510",-386,"175,400",700,"{'code': '2', 'text': '상승', 'name': 'RISING'}","31,708"
 064760,티씨케이,20261204,"+4,283",68.61%,"-7,468","+3,242","177,200","-11,000","{'code': '5', 'text': '하락', 'name': 'FALLING'}","56,344"

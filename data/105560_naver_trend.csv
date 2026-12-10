@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-105560,KB금융,20261209,"+39,100",78.16%,"-66,989","+29,065","154,800",100,"{'code': '2', 'text': '상승', 'name': 'RISING'}","652,899"
+105560,KB금융,20261209,"+39,100",78.16%,"-66,989","+29,065","154,800",100,"{'code': '2', 'text': '상승', 'name': 'RISING'}","675,775"
 105560,KB금융,20261208,"+64,399",78.15%,"+48,358","-118,631","154,400","5,100","{'code': '2', 'text': '상승', 'name': 'RISING'}","810,065"
 105560,KB금융,20261207,"-3,538",78.12%,"+1,031","+2,237","149,700",400,"{'code': '2', 'text': '상승', 'name': 'RISING'}","523,970"
 105560,KB금융,20261204,"+77,136",78.12%,"+23,704","-96,787","149,900",-600,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","942,188"

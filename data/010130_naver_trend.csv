@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-010130,고려아연,20261209,"-2,750",27.29%,"+3,852","-1,221","992,000","-20,000","{'code': '5', 'text': '하락', 'name': 'FALLING'}","13,253"
+010130,고려아연,20261209,"-2,750",27.31%,"+3,852","-1,221","992,000","-20,000","{'code': '5', 'text': '하락', 'name': 'FALLING'}","13,253"
 010130,고려아연,20261208,"-6,258",27.31%,"+7,112","-2,011","1,004,000",0,"{'code': '3', 'text': '보합', 'name': 'UNCHANGED'}","24,336"
 010130,고려아연,20261207,"-12,722",27.32%,"+33,326","-17,580","1,020,000","125,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","62,690"
 010130,고려아연,20261204,"-5,100",27.37%,"+12,920","-7,729","906,000","36,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","33,698"

@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-000810,삼성화재,20261209,"+4,504",56.89%,"-5,420",+792,"571,000","-3,000","{'code': '5', 'text': '하락', 'name': 'FALLING'}","104,226"
+000810,삼성화재,20261209,"+4,504",56.90%,"-5,420",+792,"571,000","-3,000","{'code': '5', 'text': '하락', 'name': 'FALLING'}","104,226"
 000810,삼성화재,20261208,"+7,731",56.88%,"-7,704",+92,"569,000","4,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","59,499"
 000810,삼성화재,20261207,"+7,757",56.86%,"-6,822",-896,"566,000","6,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","50,409"
 000810,삼성화재,20261204,"+5,612",56.84%,-197,"-4,991","563,000","-3,000","{'code': '5', 'text': '하락', 'name': 'FALLING'}","65,701"

@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-021240,코웨이,20261209,"+28,256",53.89%,"-1,171","-25,972","107,100","5,500","{'code': '2', 'text': '상승', 'name': 'RISING'}","248,701"
+021240,코웨이,20261209,"+28,256",53.90%,"-1,171","-25,972","107,100","5,500","{'code': '2', 'text': '상승', 'name': 'RISING'}","248,701"
 021240,코웨이,20261208,"-5,729",53.85%,"+7,852","-2,130","101,600",-900,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","117,959"
 021240,코웨이,20261207,"+10,042",53.85%,"+13,473","-23,503","102,700","3,100","{'code': '2', 'text': '상승', 'name': 'RISING'}","83,293"
 021240,코웨이,20261204,"-21,919",53.83%,"+28,499","-5,286","99,500",300,"{'code': '2', 'text': '상승', 'name': 'RISING'}","159,131"

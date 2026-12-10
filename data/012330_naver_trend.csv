@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-012330,현대모비스,20261209,"-13,969",36.61%,"+94,288","-77,967","378,000","33,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","723,927"
+012330,현대모비스,20261209,"-13,969",36.63%,"+94,288","-77,967","378,000","33,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","723,927"
 012330,현대모비스,20261208,"+8,138",36.63%,"-54,678","+44,951","345,000","2,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","250,592"
 012330,현대모비스,20261207,"+9,684",36.62%,"-18,050","+7,885","344,500","1,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","178,384"
 012330,현대모비스,20261204,"-35,547",36.62%,"+29,739","+6,799","345,000","-10,500","{'code': '5', 'text': '하락', 'name': 'FALLING'}","299,534"

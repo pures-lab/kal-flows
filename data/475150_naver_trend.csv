@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-475150,SK이터닉스,20261209,"+17,408",6.62%,"-43,240","+28,130","31,650",-900,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","223,496"
+475150,SK이터닉스,20261209,"+17,408",6.73%,"-43,240","+28,130","31,650",-900,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","223,496"
 475150,SK이터닉스,20261208,"+12,243",6.57%,"-32,797","+18,375","32,450",900,"{'code': '2', 'text': '상승', 'name': 'RISING'}","187,855"
 475150,SK이터닉스,20261207,"-7,742",6.53%,"-7,796","+16,098","31,450",-550,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","203,501"
 475150,SK이터닉스,20261204,"+72,383",6.57%,"-22,915","-50,758","32,300","-2,100","{'code': '5', 'text': '하락', 'name': 'FALLING'}","474,339"
