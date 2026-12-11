@@ -1,4 +1,4 @@
-run_at_kst=2026-12-11 20:05
+run_at_kst=2026-12-11 20:25
 [OK] 대한항공(003490) rows=60 last=20261210 -> data/003490_naver_trend.csv
 [OK] ohlcv 대한항공(003490) rows=300 20250918~20261211 -> data/003490_ohlcv.csv
 [OK] 한진칼(180640) rows=60 last=20261210 -> data/180640_naver_trend.csv
@@ -201,7 +201,7 @@ run_at_kst=2026-12-11 20:05
 [OK] ohlcv 삼성E&A(028050) rows=300 20250918~20261211 -> data/028050_ohlcv.csv
 [OK] 두산밥캣(241560) rows=60 last=20261210 -> data/241560_naver_trend.csv
 [OK] ohlcv 두산밥캣(241560) rows=300 20250918~20261211 -> data/241560_ohlcv.csv
-[OK] 두산(000150) rows=60 last=20261210 -> data/000150_naver_trend.csv
+[OK] 두산(000150) rows=60 last=20261211 -> data/000150_naver_trend.csv
 [OK] ohlcv 두산(000150) rows=300 20250918~20261211 -> data/000150_ohlcv.csv
 [OK] 삼성물산(028260) rows=60 last=20261210 -> data/028260_naver_trend.csv
 [OK] ohlcv 삼성물산(028260) rows=300 20250918~20261211 -> data/028260_ohlcv.csv
