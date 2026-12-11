@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-035900,JYP Ent.,20261210,"+105,957",17.10%,"-102,878","-3,081","47,300",0,"{'code': '3', 'text': '보합', 'name': 'UNCHANGED'}","308,587"
+035900,JYP Ent.,20261210,"+105,957",17.12%,"-102,878","-3,081","47,300",0,"{'code': '3', 'text': '보합', 'name': 'UNCHANGED'}","308,587"
 035900,JYP Ent.,20261209,"-42,036",16.80%,"+41,654",+796,"47,100",-400,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","168,450"
 035900,JYP Ent.,20261208,"+6,089",16.91%,"+4,387","-10,060","47,500",-700,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","212,085"
 035900,JYP Ent.,20261207,"+68,116",16.90%,"-25,455","-42,802","48,050",350,"{'code': '2', 'text': '상승', 'name': 'RISING'}","291,993"

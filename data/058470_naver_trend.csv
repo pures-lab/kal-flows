@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-058470,리노공업,20261210,"-730,426",25.39%,"+931,421","-197,774","54,300","2,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","1,622,163"
+058470,리노공업,20261210,"-730,426",25.10%,"+931,421","-197,774","54,300","2,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","1,622,163"
 058470,리노공업,20261209,"+13,416",26.35%,"-65,442","+53,537","52,000","-2,200","{'code': '5', 'text': '하락', 'name': 'FALLING'}","477,550"
 058470,리노공업,20261208,"-28,590",26.35%,"+46,720","-17,640","53,900","1,600","{'code': '2', 'text': '상승', 'name': 'RISING'}","310,374"
 058470,리노공업,20261207,"+15,936",26.39%,"-43,478","+29,515","52,700",500,"{'code': '2', 'text': '상승', 'name': 'RISING'}","375,812"

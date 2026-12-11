@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-017670,SK텔레콤,20261210,"-118,455",34.69%,"+311,247","-189,330","73,600","1,900","{'code': '2', 'text': '상승', 'name': 'RISING'}","1,113,438"
+017670,SK텔레콤,20261210,"-118,455",34.75%,"+311,247","-189,330","73,600","1,900","{'code': '2', 'text': '상승', 'name': 'RISING'}","1,213,438"
 017670,SK텔레콤,20261209,"+68,868",34.74%,"-73,966","+6,757","71,200","-1,200","{'code': '5', 'text': '하락', 'name': 'FALLING'}","668,826"
 017670,SK텔레콤,20261208,"+24,142",34.73%,"+13,894","-38,578","72,300",200,"{'code': '2', 'text': '상승', 'name': 'RISING'}","759,155"
 017670,SK텔레콤,20261207,"-3,214",34.73%,"+254,842","-221,425","72,600","2,400","{'code': '2', 'text': '상승', 'name': 'RISING'}","1,566,074"

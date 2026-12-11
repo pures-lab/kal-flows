@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-097950,CJ제일제당,20261210,+437,13.65%,-812,+348,"190,800",-300,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","54,783"
+097950,CJ제일제당,20261210,+437,13.64%,-812,+348,"190,800",-300,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","54,783"
 097950,CJ제일제당,20261209,"+7,163",13.65%,"-3,590","-3,320","190,900",-700,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","43,546"
 097950,CJ제일제당,20261208,"+3,167",13.59%,"-1,280","-1,657","191,800",-800,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","36,054"
 097950,CJ제일제당,20261207,"+20,400",13.57%,"-1,659","-18,669","192,300","3,800","{'code': '2', 'text': '상승', 'name': 'RISING'}","36,026"
