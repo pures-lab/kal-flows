@@ -1,6 +1,22 @@
 [
  {
   "itemCode": "036930",
+  "bizdate": "20261214",
+  "foreignerPureBuyQuant": "+69,400",
+  "foreignerHoldRatio": "8.28%",
+  "organPureBuyQuant": "+25,216",
+  "individualPureBuyQuant": "-95,378",
+  "closePrice": "140,800",
+  "compareToPreviousClosePrice": "3,700",
+  "compareToPreviousPrice": {
+   "code": "2",
+   "text": "상승",
+   "name": "RISING"
+  },
+  "accumulatedTradingVolume": "748,949"
+ },
+ {
+  "itemCode": "036930",
   "bizdate": "20261211",
   "foreignerPureBuyQuant": "-263,788",
   "foreignerHoldRatio": "8.13%",
@@ -942,21 +958,5 @@
    "name": "RISING"
   },
   "accumulatedTradingVolume": "1,122,839"
- },
- {
-  "itemCode": "036930",
-  "bizdate": "20260915",
-  "foreignerPureBuyQuant": "-245,131",
-  "foreignerHoldRatio": "8.74%",
-  "organPureBuyQuant": "-81,872",
-  "individualPureBuyQuant": "+325,421",
-  "closePrice": "197,100",
-  "compareToPreviousClosePrice": "-8,900",
-  "compareToPreviousPrice": {
-   "code": "5",
-   "text": "하락",
-   "name": "FALLING"
-  },
-  "accumulatedTradingVolume": "1,544,319"
  }
 ]
