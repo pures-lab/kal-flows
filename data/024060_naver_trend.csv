@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-024060,흥구석유,20261214,"+24,099",5.75%,+9,"-24,108","9,500",120,"{'code': '2', 'text': '상승', 'name': 'RISING'}","148,157"
+024060,흥구석유,20261214,"+24,099",5.74%,+9,"-24,108","9,500",120,"{'code': '2', 'text': '상승', 'name': 'RISING'}","148,157"
 024060,흥구석유,20261211,"-54,436",5.58%,+6,"+54,430","9,480",-340,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","204,291"
 024060,흥구석유,20261210,"-3,147",6.37%,+7,"+3,041","9,850",0,"{'code': '3', 'text': '보합', 'name': 'UNCHANGED'}","137,274"
 024060,흥구석유,20261209,"+3,380",6.37%,"+1,270","-4,650","9,890",-10,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","97,037"

@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-080220,제주반도체,20261214,"+10,164",1.80%,"+2,883","-13,495","51,300",700,"{'code': '2', 'text': '상승', 'name': 'RISING'}","335,997"
+080220,제주반도체,20261214,"+10,164",1.82%,"+2,883","-13,495","51,300",700,"{'code': '2', 'text': '상승', 'name': 'RISING'}","335,997"
 080220,제주반도체,20261211,"-75,122",1.77%,"+34,877","+40,082","52,000","-1,800","{'code': '5', 'text': '하락', 'name': 'FALLING'}","530,261"
 080220,제주반도체,20261210,"+144,670",1.99%,"-161,888","+17,064","53,900",700,"{'code': '2', 'text': '상승', 'name': 'RISING'}","792,388"
 080220,제주반도체,20261209,"-29,484",1.63%,-211,"+29,735","52,800","-1,700","{'code': '5', 'text': '하락', 'name': 'FALLING'}","321,922"

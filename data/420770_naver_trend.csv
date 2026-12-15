@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-420770,기가비스,20261214,"+26,433",6.31%,"-5,384","-20,925","76,200","4,500","{'code': '2', 'text': '상승', 'name': 'RISING'}","95,864"
+420770,기가비스,20261214,"+26,433",6.13%,"-5,384","-20,925","76,200","4,500","{'code': '2', 'text': '상승', 'name': 'RISING'}","95,864"
 420770,기가비스,20261211,"+9,234",6.10%,"-41,241","+33,526","74,000","-7,100","{'code': '5', 'text': '하락', 'name': 'FALLING'}","114,184"
 420770,기가비스,20261210,"-69,417",6.06%,"+81,453","-11,969","82,400","1,600","{'code': '2', 'text': '상승', 'name': 'RISING'}","152,214"
 420770,기가비스,20261209,"+5,672",6.60%,"+1,087","-6,880","80,300",-800,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","37,050"

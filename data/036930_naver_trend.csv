@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-036930,주성엔지니어링,20261214,"+69,400",8.28%,"+25,216","-95,378","140,800","3,700","{'code': '2', 'text': '상승', 'name': 'RISING'}","748,949"
+036930,주성엔지니어링,20261214,"+69,400",8.49%,"+25,216","-95,378","140,800","3,700","{'code': '2', 'text': '상승', 'name': 'RISING'}","748,949"
 036930,주성엔지니어링,20261211,"-263,788",8.13%,"-127,945","+389,551","141,800","-9,400","{'code': '5', 'text': '하락', 'name': 'FALLING'}","1,273,861"
 036930,주성엔지니어링,20261210,"+31,829",8.56%,"-137,763","+103,774","151,600",900,"{'code': '2', 'text': '상승', 'name': 'RISING'}","1,299,206"
 036930,주성엔지니어링,20261209,"+7,326",8.31%,"+17,781","-14,015","150,500","-4,400","{'code': '5', 'text': '하락', 'name': 'FALLING'}","699,704"

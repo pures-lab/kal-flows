@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-066570,LG전자,20261214,"-21,253",29.38%,"+83,094","-61,023","150,900","5,200","{'code': '2', 'text': '상승', 'name': 'RISING'}","431,220"
+066570,LG전자,20261214,"-21,253",29.39%,"+83,094","-61,023","150,900","5,200","{'code': '2', 'text': '상승', 'name': 'RISING'}","431,220"
 066570,LG전자,20261211,"-77,967",29.40%,"-65,944","+142,533","147,800","-7,200","{'code': '5', 'text': '하락', 'name': 'FALLING'}","584,090"
 066570,LG전자,20261210,"+577,958",29.49%,"-561,400","-19,043","153,100","4,100","{'code': '2', 'text': '상승', 'name': 'RISING'}","1,663,045"
 066570,LG전자,20261209,"-3,801",29.12%,"-52,994","+57,603","148,600","-3,500","{'code': '5', 'text': '하락', 'name': 'FALLING'}","577,148"

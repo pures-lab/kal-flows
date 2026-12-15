@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-196170,알테오젠,20261214,"+101,584",17.01%,"+112,388","-211,323","183,600","14,900","{'code': '2', 'text': '상승', 'name': 'RISING'}","475,485"
+196170,알테오젠,20261214,"+101,584",17.08%,"+112,388","-211,323","183,600","14,900","{'code': '2', 'text': '상승', 'name': 'RISING'}","475,485"
 196170,알테오젠,20261211,"-47,901",16.86%,"-69,831","+123,115","170,300","-9,800","{'code': '5', 'text': '하락', 'name': 'FALLING'}","300,352"
 196170,알테오젠,20261210,"+200,981",16.99%,"-243,191","+43,118","180,200",200,"{'code': '2', 'text': '상승', 'name': 'RISING'}","725,834"
 196170,알테오젠,20261209,"-24,118",16.74%,"+17,548","+17,433","179,100","-4,400","{'code': '5', 'text': '하락', 'name': 'FALLING'}","319,750"

@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-425420,티에프이,20261214,"-2,632",2.63%,"+3,069","-1,511","53,700",500,"{'code': '2', 'text': '상승', 'name': 'RISING'}","86,828"
+425420,티에프이,20261214,"-2,632",2.67%,"+3,069","-1,511","53,700",500,"{'code': '2', 'text': '상승', 'name': 'RISING'}","86,828"
 425420,티에프이,20261211,"-16,184",2.66%,"+6,016","+10,132","54,500",100,"{'code': '2', 'text': '상승', 'name': 'RISING'}","201,445"
 425420,티에프이,20261210,"-69,923",2.79%,"+62,342","+8,582","55,400","1,100","{'code': '2', 'text': '상승', 'name': 'RISING'}","194,895"
 425420,티에프이,20261209,"+13,189",3.53%,"+62,250","-73,241","54,200","3,600","{'code': '2', 'text': '상승', 'name': 'RISING'}","271,832"
