@@ -1,4 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
+020560,아시아나항공,20261216,0,3.72%,0,0,"8,550",0,"{'code': '3', 'text': '보합', 'name': 'UNCHANGED'}",-
 020560,아시아나항공,20261215,0,3.72%,0,0,"8,550",0,"{'code': '3', 'text': '보합', 'name': 'UNCHANGED'}",-
 020560,아시아나항공,20261214,0,3.72%,0,0,"8,550",0,"{'code': '3', 'text': '보합', 'name': 'UNCHANGED'}",-
 020560,아시아나항공,20261211,"-399,190",3.72%,"+486,951","-95,047","8,610",-30,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","1,491,856"
@@ -58,4 +59,3 @@
 020560,아시아나항공,20260922,"+159,353",3.92%,"+273,809","-433,155","8,330",630,"{'code': '2', 'text': '상승', 'name': 'RISING'}","607,129"
 020560,아시아나항공,20260921,"-16,601",3.82%,"+25,563","-8,962","7,690",-40,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","42,878"
 020560,아시아나항공,20260918,"-32,771",3.83%,"+27,868","+4,903","7,810",-30,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","219,907"
-020560,아시아나항공,20260917,"+5,562",3.85%,"+15,535","-21,239","7,910",90,"{'code': '2', 'text': '상승', 'name': 'RISING'}","48,105"
