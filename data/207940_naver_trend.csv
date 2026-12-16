@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-207940,삼성바이오로직스,20261215,"-21,745",12.47%,"+6,491","+14,397","1,425,000","-95,000","{'code': '5', 'text': '하락', 'name': 'FALLING'}","78,978"
+207940,삼성바이오로직스,20261215,"-21,745",12.45%,"+6,491","+14,397","1,425,000","-95,000","{'code': '5', 'text': '하락', 'name': 'FALLING'}","78,978"
 207940,삼성바이오로직스,20261214,"+4,433",12.52%,"+15,591","-18,907","1,513,000","66,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","59,239"
 207940,삼성바이오로직스,20261211,"+1,338",12.52%,"+5,509","-6,985","1,449,000","-11,000","{'code': '5', 'text': '하락', 'name': 'FALLING'}","51,630"
 207940,삼성바이오로직스,20261210,"-1,082",12.52%,"+11,525","-10,989","1,451,000","21,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","95,045"

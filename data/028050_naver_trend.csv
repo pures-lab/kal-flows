@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-028050,삼성E&A,20261215,"+49,980",40.65%,"-243,462","-56,061","65,500",700,"{'code': '2', 'text': '상승', 'name': 'RISING'}","1,309,903"
+028050,삼성E&A,20261215,"+49,980",40.66%,"-243,462","-56,061","65,500",700,"{'code': '2', 'text': '상승', 'name': 'RISING'}","1,309,903"
 028050,삼성E&A,20261214,"-22,757",40.63%,"-166,186","-60,267","64,500",-500,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","1,548,139"
 028050,삼성E&A,20261211,"-90,576",40.64%,"-110,353","-50,193","65,600",-700,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","1,525,550"
 028050,삼성E&A,20261210,"+194,825",40.68%,"-380,710","-70,580","66,900",-700,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","1,785,485"

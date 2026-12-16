@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-090430,아모레퍼시픽,20261215,"-25,064",26.08%,"+18,364","+6,517","141,400","-3,500","{'code': '5', 'text': '하락', 'name': 'FALLING'}","169,577"
+090430,아모레퍼시픽,20261215,"-25,064",26.07%,"+18,364","+6,517","141,400","-3,500","{'code': '5', 'text': '하락', 'name': 'FALLING'}","181,433"
 090430,아모레퍼시픽,20261214,"-25,931",26.12%,"+45,030","-19,111","144,500","2,100","{'code': '2', 'text': '상승', 'name': 'RISING'}","183,998"
 090430,아모레퍼시픽,20261211,"-5,059",26.16%,"+8,026","-2,264","141,800","-3,200","{'code': '5', 'text': '하락', 'name': 'FALLING'}","123,370"
 090430,아모레퍼시픽,20261210,"+32,277",26.16%,"-14,235","-18,171","144,300",300,"{'code': '2', 'text': '상승', 'name': 'RISING'}","211,313"

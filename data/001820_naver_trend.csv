@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-001820,삼화콘덴서,20261215,"+1,323",8.41%,"+4,930","-5,932","91,200",700,"{'code': '2', 'text': '상승', 'name': 'RISING'}","129,448"
+001820,삼화콘덴서,20261215,"+1,323",8.52%,"+4,930","-5,932","91,200",700,"{'code': '2', 'text': '상승', 'name': 'RISING'}","129,448"
 001820,삼화콘덴서,20261214,"-25,935",8.39%,"-1,299","+25,435","90,500",-600,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","138,223"
 001820,삼화콘덴서,20261211,"-65,398",8.64%,"+40,273","+24,764","94,000","-4,600","{'code': '5', 'text': '하락', 'name': 'FALLING'}","205,866"
 001820,삼화콘덴서,20261210,"-57,243",9.55%,"+34,432","+23,157","98,000",200,"{'code': '2', 'text': '상승', 'name': 'RISING'}","351,141"

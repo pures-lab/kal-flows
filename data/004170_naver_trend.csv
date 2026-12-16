@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-004170,신세계,20261215,+570,29.40%,"-15,720","+15,210","245,000","-11,500","{'code': '5', 'text': '하락', 'name': 'FALLING'}","81,167"
+004170,신세계,20261215,+570,29.34%,"-15,720","+15,210","245,000","-11,500","{'code': '5', 'text': '하락', 'name': 'FALLING'}","139,456"
 004170,신세계,20261214,"+7,679",29.40%,"+7,313","-14,985","256,500","7,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","55,362"
 004170,신세계,20261211,"-8,732",29.26%,"-4,798","+13,397","251,500","-8,500","{'code': '5', 'text': '하락', 'name': 'FALLING'}","73,672"
 004170,신세계,20261210,"-25,504",29.39%,"+2,388","+22,961","262,500","-6,000","{'code': '5', 'text': '하락', 'name': 'FALLING'}","91,662"
