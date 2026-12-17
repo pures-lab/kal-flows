@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-128940,한미약품,20261216,"-4,156",10.75%,"+2,180",+621,"451,500",0,"{'code': '3', 'text': '보합', 'name': 'UNCHANGED'}","58,025"
+128940,한미약품,20261216,"-4,156",10.67%,"+2,180",+621,"451,500",0,"{'code': '3', 'text': '보합', 'name': 'UNCHANGED'}","58,025"
 128940,한미약품,20261215,"-4,101",10.78%,"-16,456","+22,075","451,500","-23,000","{'code': '5', 'text': '하락', 'name': 'FALLING'}","85,713"
 128940,한미약품,20261214,"+2,184",10.86%,"+5,395","-8,846","472,000","18,500","{'code': '2', 'text': '상승', 'name': 'RISING'}","70,474"
 128940,한미약품,20261211,"+3,992",10.83%,"-12,518","+8,569","457,000","-16,500","{'code': '5', 'text': '하락', 'name': 'FALLING'}","49,899"

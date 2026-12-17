@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-071970,HD현대마린엔진,20261216,"-6,506",14.17%,"+26,333","-10,391","40,350",-250,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","122,365"
+071970,HD현대마린엔진,20261216,"-6,506",13.98%,"+26,333","-10,391","40,350",-250,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","122,365"
 071970,HD현대마린엔진,20261215,"-8,551",14.19%,"+34,109","-25,075","40,800","1,150","{'code': '2', 'text': '상승', 'name': 'RISING'}","166,576"
 071970,HD현대마린엔진,20261214,+649,14.24%,"+15,743","-16,091","39,600","1,900","{'code': '2', 'text': '상승', 'name': 'RISING'}","77,419"
 071970,HD현대마린엔진,20261211,"+13,572",14.26%,"+3,107","-15,899","38,300",-250,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","106,763"

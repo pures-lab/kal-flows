@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-251270,넷마블,20261216,"-55,654",14.83%,"-21,208","+76,822","30,700","-1,250","{'code': '5', 'text': '하락', 'name': 'FALLING'}","157,693"
+251270,넷마블,20261216,"-55,654",14.81%,"-21,208","+76,822","30,700","-1,250","{'code': '5', 'text': '하락', 'name': 'FALLING'}","157,693"
 251270,넷마블,20261215,"-11,201",14.90%,"+6,376","+4,814","32,050",-700,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","98,326"
 251270,넷마블,20261214,"+21,086",14.92%,"+13,093","-34,169","32,450",900,"{'code': '2', 'text': '상승', 'name': 'RISING'}","92,292"
 251270,넷마블,20261211,"-15,633",14.88%,"-8,934","+24,626","31,750","-1,200","{'code': '5', 'text': '하락', 'name': 'FALLING'}","89,150"

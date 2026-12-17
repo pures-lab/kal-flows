@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-010170,대한광통신,20261216,"-445,775",3.28%,"-121,472","+579,681","15,160",-510,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","3,687,397"
+010170,대한광통신,20261216,"-445,775",3.26%,"-121,472","+579,681","15,160",-510,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","3,687,397"
 010170,대한광통신,20261215,"-367,226",3.57%,"+179,407","+197,235","15,660",200,"{'code': '2', 'text': '상승', 'name': 'RISING'}","3,691,709"
 010170,대한광통신,20261214,"+199,910",3.86%,"+285,333","-503,093","15,580",440,"{'code': '2', 'text': '상승', 'name': 'RISING'}","6,839,193"
 010170,대한광통신,20261211,"-1,341,161",3.76%,"-690,349","+1,949,587","15,500","-1,380","{'code': '5', 'text': '하락', 'name': 'FALLING'}","9,390,076"
