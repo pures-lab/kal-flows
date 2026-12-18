@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-012450,한화에어로스페이스,20261217,"+4,101",45.05%,"-31,786","+27,386","639,000","-16,000","{'code': '5', 'text': '하락', 'name': 'FALLING'}","136,458"
+012450,한화에어로스페이스,20261217,"+4,101",45.04%,"-31,786","+27,386","639,000","-16,000","{'code': '5', 'text': '하락', 'name': 'FALLING'}","162,362"
 012450,한화에어로스페이스,20261216,"+5,529",45.05%,"-10,951","+5,773","658,000","-17,000","{'code': '5', 'text': '하락', 'name': 'FALLING'}","153,912"
 012450,한화에어로스페이스,20261215,"-15,382",45.04%,"+4,635","+10,650","675,000","-23,000","{'code': '5', 'text': '하락', 'name': 'FALLING'}","118,380"
 012450,한화에어로스페이스,20261214,"-2,582",45.09%,+902,"+1,488","699,000","-1,000","{'code': '5', 'text': '하락', 'name': 'FALLING'}","77,861"

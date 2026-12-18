@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-326030,SK바이오팜,20261217,"-6,543",10.14%,"+3,349","+5,419","86,000",600,"{'code': '2', 'text': '상승', 'name': 'RISING'}","68,061"
+326030,SK바이오팜,20261217,"-6,543",10.13%,"+3,349","+5,419","86,000",600,"{'code': '2', 'text': '상승', 'name': 'RISING'}","68,061"
 326030,SK바이오팜,20261216,"-29,658",10.15%,"+9,037","+20,619","85,800","-1,300","{'code': '5', 'text': '하락', 'name': 'FALLING'}","94,190"
 326030,SK바이오팜,20261215,"-43,026",10.20%,"+27,874","+15,149","87,700","-1,900","{'code': '5', 'text': '하락', 'name': 'FALLING'}","94,269"
 326030,SK바이오팜,20261214,"+6,488",10.26%,"+12,962","-2,732","90,000","2,800","{'code': '2', 'text': '상승', 'name': 'RISING'}","75,722"

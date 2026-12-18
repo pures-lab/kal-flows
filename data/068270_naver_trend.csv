@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-068270,셀트리온,20261217,"+42,561",26.40%,"-25,770","-16,477","213,500","1,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","275,069"
+068270,셀트리온,20261217,"+42,561",26.39%,"-25,770","-16,477","213,500","1,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","275,069"
 068270,셀트리온,20261216,"+76,460",26.38%,"-24,600","-49,187","212,000","-3,000","{'code': '5', 'text': '하락', 'name': 'FALLING'}","379,793"
 068270,셀트리온,20261215,"-144,882",26.36%,"-13,093","+155,405","214,500","-12,000","{'code': '5', 'text': '하락', 'name': 'FALLING'}","740,300"
 068270,셀트리온,20261214,"+133,770",26.45%,"+65,180","-198,415","226,500","9,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","571,250"

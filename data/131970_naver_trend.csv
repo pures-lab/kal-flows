@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-131970,두산테스나,20261217,"-16,390",9.05%,"+17,462","-2,094","71,000","4,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","180,869"
+131970,두산테스나,20261217,"-16,390",8.99%,"+17,462","-2,094","71,000","4,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","180,869"
 131970,두산테스나,20261216,"+9,844",9.13%,"+20,433","-29,277","67,800","3,300","{'code': '2', 'text': '상승', 'name': 'RISING'}","171,921"
 131970,두산테스나,20261215,"+67,602",9.17%,"-86,699","+19,097","64,400",500,"{'code': '2', 'text': '상승', 'name': 'RISING'}","221,874"
 131970,두산테스나,20261214,"+19,070",8.88%,"-1,445","-17,498","63,300","1,700","{'code': '2', 'text': '상승', 'name': 'RISING'}","129,310"

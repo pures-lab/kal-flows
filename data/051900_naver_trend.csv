@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-051900,LG생활건강,20261217,"-3,437",32.35%,"-1,365","+4,801","244,000","-2,000","{'code': '5', 'text': '하락', 'name': 'FALLING'}","18,356"
+051900,LG생활건강,20261217,"-3,437",32.20%,"-1,365","+4,801","244,000","-2,000","{'code': '5', 'text': '하락', 'name': 'FALLING'}","18,356"
 051900,LG생활건강,20261216,+937,32.38%,"-2,616","+1,735","247,000","-6,500","{'code': '5', 'text': '하락', 'name': 'FALLING'}","24,232"
 051900,LG생활건강,20261215,-543,32.39%,"+3,138","-1,808","253,000","-3,000","{'code': '5', 'text': '하락', 'name': 'FALLING'}","27,395"
 051900,LG생활건강,20261214,-488,32.40%,+795,-308,"255,500","4,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","19,875"

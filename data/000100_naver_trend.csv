@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-000100,유한양행,20261217,"-11,215",20.72%,"-10,989","+22,177","75,100",300,"{'code': '2', 'text': '상승', 'name': 'RISING'}","133,563"
+000100,유한양행,20261217,"-11,215",20.70%,"-10,989","+22,177","75,100",300,"{'code': '2', 'text': '상승', 'name': 'RISING'}","133,563"
 000100,유한양행,20261216,"-49,689",20.73%,"-31,663","+81,059","75,200","-2,100","{'code': '5', 'text': '하락', 'name': 'FALLING'}","171,502"
 000100,유한양행,20261215,"-130,193",20.99%,"-13,232","+143,152","77,400","-3,300","{'code': '5', 'text': '하락', 'name': 'FALLING'}","357,822"
 000100,유한양행,20261214,"+87,064",21.21%,"+55,788","-142,167","80,200","3,900","{'code': '2', 'text': '상승', 'name': 'RISING'}","267,092"

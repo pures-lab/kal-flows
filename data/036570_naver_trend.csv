@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-036570,NC,20261217,+503,39.57%,"-2,385","+1,882","177,700",100,"{'code': '2', 'text': '상승', 'name': 'RISING'}","48,876"
+036570,NC,20261217,+503,39.55%,"-2,385","+1,882","177,700",100,"{'code': '2', 'text': '상승', 'name': 'RISING'}","48,876"
 036570,NC,20261216,"-25,131",39.57%,"-19,499","+44,979","178,600","-11,600","{'code': '5', 'text': '하락', 'name': 'FALLING'}","86,293"
 036570,NC,20261215,"-24,521",39.76%,"+25,885","-1,364","190,400","-1,900","{'code': '5', 'text': '하락', 'name': 'FALLING'}","70,122"
 036570,NC,20261214,"+6,933",39.86%,"+3,479","-10,192","191,000","6,500","{'code': '2', 'text': '상승', 'name': 'RISING'}","37,648"
