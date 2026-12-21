@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-032640,LG유플러스,20261218,"-7,755",39.80%,"+23,768","-12,590","14,830",30,"{'code': '2', 'text': '상승', 'name': 'RISING'}","1,480,365"
+032640,LG유플러스,20261218,"-7,755",39.79%,"+23,768","-12,590","14,830",30,"{'code': '2', 'text': '상승', 'name': 'RISING'}","1,638,137"
 032640,LG유플러스,20261217,"-47,765",39.80%,"+38,245","+9,346","14,840",150,"{'code': '2', 'text': '상승', 'name': 'RISING'}","777,595"
 032640,LG유플러스,20261216,"+178,015",39.83%,"-206,789","+31,566","14,710",-200,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","731,284"
 032640,LG유플러스,20261215,"+525,317",39.79%,"-930,730","+390,297","14,820",-510,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","3,149,875"

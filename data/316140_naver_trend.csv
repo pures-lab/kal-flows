@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-316140,우리금융지주,20261218,"+85,343",50.48%,"-122,072","+35,782","29,100",250,"{'code': '2', 'text': '상승', 'name': 'RISING'}","1,716,012"
+316140,우리금융지주,20261218,"+85,343",50.47%,"-122,072","+35,782","29,100",250,"{'code': '2', 'text': '상승', 'name': 'RISING'}","1,774,735"
 316140,우리금융지주,20261217,"+117,961",50.46%,"-188,423","+72,448","29,100",200,"{'code': '2', 'text': '상승', 'name': 'RISING'}","1,528,910"
 316140,우리금융지주,20261216,"-49,918",50.46%,"+63,434","-20,728","28,900",450,"{'code': '2', 'text': '상승', 'name': 'RISING'}","1,756,910"
 316140,우리금융지주,20261215,"-565,509",50.51%,"-895,322","+1,429,688","28,650","-1,800","{'code': '5', 'text': '하락', 'name': 'FALLING'}","5,023,547"

@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-009150,삼성전기,20261218,"-6,217",35.34%,"+47,173","-37,883","980,000","4,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","615,196"
+009150,삼성전기,20261218,"-6,217",35.34%,"+47,173","-37,883","980,000","4,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","617,711"
 009150,삼성전기,20261217,"+47,871",35.35%,"+33,881","-82,703","994,000","48,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","483,041"
 009150,삼성전기,20261216,"+40,644",35.29%,"+83,315","-125,498","954,000","45,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","659,761"
 009150,삼성전기,20261215,"-62,216",35.15%,"+37,059","+27,794","907,000","-7,000","{'code': '5', 'text': '하락', 'name': 'FALLING'}","514,299"

@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-000660,SK하이닉스,20261218,"+28,538",49.07%,"+114,557","-129,418","1,224,000",0,"{'code': '3', 'text': '보합', 'name': 'UNCHANGED'}","3,065,934"
+000660,SK하이닉스,20261218,"+28,538",49.06%,"+114,557","-129,418","1,224,000",0,"{'code': '3', 'text': '보합', 'name': 'UNCHANGED'}","3,786,235"
 000660,SK하이닉스,20261217,"+41,189",49.07%,"+207,223","-236,086","1,245,000","69,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","2,481,166"
 000660,SK하이닉스,20261216,"-297,162",49.04%,"-137,517","-319,234","1,179,000","24,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","3,627,056"
 000660,SK하이닉스,20261215,"-738,994",49.09%,"-186,972","+219,491","1,150,000","-41,000","{'code': '5', 'text': '하락', 'name': 'FALLING'}","3,342,893"

@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-003490,대한항공,20261218,"+169,736",28.13%,"-239,414","+69,106","29,650",0,"{'code': '3', 'text': '보합', 'name': 'UNCHANGED'}","1,783,848"
+003490,대한항공,20261218,"+169,736",28.13%,"-239,414","+69,106","29,650",0,"{'code': '3', 'text': '보합', 'name': 'UNCHANGED'}","1,798,894"
 003490,대한항공,20261217,"-55,389",28.09%,"-209,227","+259,939","29,850",-750,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","2,139,636"
 003490,대한항공,20261216,"-62,574",28.10%,"+58,030","+5,165","30,550",50,"{'code': '2', 'text': '상승', 'name': 'RISING'}","2,112,728"
 003490,대한항공,20261215,"-1,164,436",28.12%,"-124,615","+1,278,093","30,700","-2,200","{'code': '5', 'text': '하락', 'name': 'FALLING'}","3,718,167"
