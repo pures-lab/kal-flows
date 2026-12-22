@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-047810,한국항공우주,20261221,"+28,943",23.36%,"+3,126","-28,696","100,200","3,800","{'code': '2', 'text': '상승', 'name': 'RISING'}","232,975"
+047810,한국항공우주,20261221,"+28,943",23.39%,"+3,126","-28,696","100,200","3,800","{'code': '2', 'text': '상승', 'name': 'RISING'}","232,975"
 047810,한국항공우주,20261218,"-42,134",23.33%,"-2,235","+44,268","96,900",-100,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","388,264"
 047810,한국항공우주,20261217,"-33,412",23.39%,"-4,081","+38,071","97,800",-200,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","165,205"
 047810,한국항공우주,20261216,"+17,853",23.44%,"-12,450","-5,935","98,400","-1,200","{'code': '5', 'text': '하락', 'name': 'FALLING'}","184,031"

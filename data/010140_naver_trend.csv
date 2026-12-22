@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-010140,삼성중공업,20261221,"+85,113",28.65%,"+91,793","-153,651","16,060",140,"{'code': '2', 'text': '상승', 'name': 'RISING'}","2,521,742"
+010140,삼성중공업,20261221,"+85,113",28.64%,"+91,793","-153,651","16,060",140,"{'code': '2', 'text': '상승', 'name': 'RISING'}","2,521,742"
 010140,삼성중공업,20261218,"+399,709",28.64%,"+338,320","-726,702","16,030",670,"{'code': '2', 'text': '상승', 'name': 'RISING'}","5,243,757"
 010140,삼성중공업,20261217,"+371,193",28.51%,"-312,082","-68,184","15,420",160,"{'code': '2', 'text': '상승', 'name': 'RISING'}","2,195,129"
 010140,삼성중공업,20261216,"+40,951",28.46%,"-345,748","+308,991","15,340",-200,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","2,649,971"

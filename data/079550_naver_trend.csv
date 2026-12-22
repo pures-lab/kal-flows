@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-079550,LIG디펜스앤에어로스페이스,20261221,"+55,837",28.56%,"+6,949","-62,840","421,500","31,500","{'code': '2', 'text': '상승', 'name': 'RISING'}","159,092"
+079550,LIG디펜스앤에어로스페이스,20261221,"+55,837",28.58%,"+6,949","-62,840","421,500","31,500","{'code': '2', 'text': '상승', 'name': 'RISING'}","159,092"
 079550,LIG디펜스앤에어로스페이스,20261218,"+9,097",28.31%,-957,"-8,033","391,500","-1,500","{'code': '5', 'text': '하락', 'name': 'FALLING'}","69,395"
 079550,LIG디펜스앤에어로스페이스,20261217,"+5,629",28.27%,"-5,710",-80,"396,000","-4,000","{'code': '5', 'text': '하락', 'name': 'FALLING'}","69,776"
 079550,LIG디펜스앤에어로스페이스,20261216,"+13,064",28.25%,"-10,345","-2,519","401,000","-10,500","{'code': '5', 'text': '하락', 'name': 'FALLING'}","63,778"

@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-069960,현대백화점,20261221,"+8,095",25.61%,"-4,989","-3,570","77,700","1,200","{'code': '2', 'text': '상승', 'name': 'RISING'}","44,522"
+069960,현대백화점,20261221,"+8,095",25.65%,"-4,989","-3,570","77,700","1,200","{'code': '2', 'text': '상승', 'name': 'RISING'}","44,522"
 069960,현대백화점,20261218,-802,25.57%,"-20,695","+20,322","76,700","-2,300","{'code': '5', 'text': '하락', 'name': 'FALLING'}","82,933"
 069960,현대백화점,20261217,+16,25.66%,"-8,944","+9,200","79,500","-1,000","{'code': '5', 'text': '하락', 'name': 'FALLING'}","81,128"
 069960,현대백화점,20261216,"+4,069",25.67%,"+2,821","-6,990","80,000","1,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","63,395"

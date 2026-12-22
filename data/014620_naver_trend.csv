@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-014620,성광벤드,20261221,"-114,554",34.96%,"+153,961","-40,061","23,450","1,550","{'code': '2', 'text': '상승', 'name': 'RISING'}","274,137"
+014620,성광벤드,20261221,"-114,554",34.99%,"+153,961","-40,061","23,450","1,550","{'code': '2', 'text': '상승', 'name': 'RISING'}","274,137"
 014620,성광벤드,20261218,"-3,648",35.16%,"+9,773","-6,125","21,950",550,"{'code': '2', 'text': '상승', 'name': 'RISING'}","70,033"
 014620,성광벤드,20261217,"+27,285",35.15%,"-45,685","+18,400","21,650",-50,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","122,703"
 014620,성광벤드,20261216,"+5,123",35.09%,"+1,103","-6,186","22,050",750,"{'code': '2', 'text': '상승', 'name': 'RISING'}","55,575"

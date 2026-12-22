@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-272210,한화시스템,20261221,"+93,751",9.46%,"+96,458","-190,190","71,800","4,800","{'code': '2', 'text': '상승', 'name': 'RISING'}","810,531"
+272210,한화시스템,20261221,"+93,751",9.49%,"+96,458","-190,190","71,800","4,800","{'code': '2', 'text': '상승', 'name': 'RISING'}","810,531"
 272210,한화시스템,20261218,"+80,031",9.41%,"+37,790","-116,583","67,200","1,600","{'code': '2', 'text': '상승', 'name': 'RISING'}","556,820"
 272210,한화시스템,20261217,"-15,706",9.34%,"-94,170","+110,617","66,000","-2,200","{'code': '5', 'text': '하락', 'name': 'FALLING'}","562,242"
 272210,한화시스템,20261216,"-70,473",9.45%,"+98,498","-29,724","68,600",400,"{'code': '2', 'text': '상승', 'name': 'RISING'}","420,252"
