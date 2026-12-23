@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-259960,크래프톤,20261222,"-2,978",42.86%,"-9,166","-19,652","195,300","4,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","75,083"
+259960,크래프톤,20261222,"-2,978",42.89%,"-9,166","-19,652","195,300","4,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","75,083"
 259960,크래프톤,20261221,"-15,340",42.87%,"-30,443","+13,750","192,200","-3,100","{'code': '5', 'text': '하락', 'name': 'FALLING'}","110,687"
 259960,크래프톤,20261218,"-17,881",42.90%,"-20,058","+6,013","196,700","-1,800","{'code': '5', 'text': '하락', 'name': 'FALLING'}","135,007"
 259960,크래프톤,20261217,"-16,323",42.95%,"-19,115","+5,433","200,000","-1,000","{'code': '5', 'text': '하락', 'name': 'FALLING'}","80,980"

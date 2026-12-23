@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-035420,NAVER,20261222,"+22,942",34.82%,"+13,655","-35,519","154,900","-1,700","{'code': '5', 'text': '하락', 'name': 'FALLING'}","444,753"
+035420,NAVER,20261222,"+22,942",34.83%,"+13,655","-35,519","154,900","-1,700","{'code': '5', 'text': '하락', 'name': 'FALLING'}","444,753"
 035420,NAVER,20261221,"+144,468",34.80%,"+61,226","-199,584","157,300","6,400","{'code': '2', 'text': '상승', 'name': 'RISING'}","774,885"
 035420,NAVER,20261218,"+63,983",34.65%,"+46,611","-110,065","150,700","1,500","{'code': '2', 'text': '상승', 'name': 'RISING'}","1,300,316"
 035420,NAVER,20261217,"-33,230",34.57%,"-109,565","+145,929","149,500","1,800","{'code': '2', 'text': '상승', 'name': 'RISING'}","809,256"

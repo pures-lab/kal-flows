@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-006400,삼성SDI,20261222,"-99,121",25.71%,"-242,037","+336,965","438,000","-32,000","{'code': '5', 'text': '하락', 'name': 'FALLING'}","642,758"
+006400,삼성SDI,20261222,"-99,121",25.57%,"-242,037","+336,965","438,000","-32,000","{'code': '5', 'text': '하락', 'name': 'FALLING'}","642,758"
 006400,삼성SDI,20261221,"-4,893",25.83%,"-78,435","+79,218","471,000","1,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","355,777"
 006400,삼성SDI,20261218,"+2,982",25.84%,"-41,959","+39,327","470,500","-4,000","{'code': '5', 'text': '하락', 'name': 'FALLING'}","352,544"
 006400,삼성SDI,20261217,"-25,094",25.87%,"-67,856","+88,324","481,500","-4,000","{'code': '5', 'text': '하락', 'name': 'FALLING'}","366,338"
