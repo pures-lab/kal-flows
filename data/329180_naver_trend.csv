@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-329180,HD현대중공업,20261223,"-21,359",13.28%,"+30,161","-9,707","284,500","4,500","{'code': '2', 'text': '상승', 'name': 'RISING'}","169,389"
+329180,HD현대중공업,20261223,"-21,359",13.27%,"+30,161","-9,707","284,500","4,500","{'code': '2', 'text': '상승', 'name': 'RISING'}","169,389"
 329180,HD현대중공업,20261222,"-24,481",13.30%,"+33,704","-10,974","279,000","3,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","197,503"
 329180,HD현대중공업,20261221,"-18,871",13.33%,"-23,038","+40,461","278,000","3,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","218,704"
 329180,HD현대중공업,20261218,"-5,545",13.31%,"+54,824","-52,760","279,000","20,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","485,174"

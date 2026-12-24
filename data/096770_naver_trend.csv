@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-096770,SK이노베이션,20261223,"+3,721",16.64%,"+19,424","-26,089","93,700","1,300","{'code': '2', 'text': '상승', 'name': 'RISING'}","316,939"
+096770,SK이노베이션,20261223,"+3,721",16.66%,"+19,424","-26,089","93,700","1,300","{'code': '2', 'text': '상승', 'name': 'RISING'}","316,939"
 096770,SK이노베이션,20261222,"-6,013",16.64%,"-47,036","+54,181","92,200","-1,200","{'code': '5', 'text': '하락', 'name': 'FALLING'}","226,449"
 096770,SK이노베이션,20261221,"-5,835",16.64%,"+19,763","-13,085","93,600","1,600","{'code': '2', 'text': '상승', 'name': 'RISING'}","251,005"
 096770,SK이노베이션,20261218,"+24,071",16.63%,"-26,335",+311,"92,600","1,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","444,791"

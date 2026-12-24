@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-086790,하나금융지주,20261223,"-15,647",68.81%,"+57,597","-41,924","112,900","1,900","{'code': '2', 'text': '상승', 'name': 'RISING'}","321,735"
+086790,하나금융지주,20261223,"-15,647",68.81%,"+57,597","-41,924","112,900","1,900","{'code': '2', 'text': '상승', 'name': 'RISING'}","362,314"
 086790,하나금융지주,20261222,"+46,412",68.81%,"-28,042","-17,803","110,600",-200,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","355,198"
 086790,하나금융지주,20261221,"-33,214",68.79%,"+15,863","+18,053","110,400",800,"{'code': '2', 'text': '상승', 'name': 'RISING'}","618,414"
 086790,하나금융지주,20261218,"+38,998",68.79%,"+26,712","-65,437","108,900","2,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","1,854,866"

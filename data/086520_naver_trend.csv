@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-086520,에코프로,20261223,"-88,229",17.63%,"-19,240","+112,478","70,800",-700,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","395,861"
+086520,에코프로,20261223,"-88,229",17.59%,"-19,240","+112,478","70,800",-700,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","395,861"
 086520,에코프로,20261222,"+177,052",17.70%,"-114,888","-62,976","71,300","-1,000","{'code': '5', 'text': '하락', 'name': 'FALLING'}","499,705"
 086520,에코프로,20261221,"-51,127",17.66%,"+36,704","+17,281","72,800",800,"{'code': '2', 'text': '상승', 'name': 'RISING'}","431,312"
 086520,에코프로,20261218,-329,17.64%,"+52,568","-51,448","72,000",100,"{'code': '2', 'text': '상승', 'name': 'RISING'}","435,805"

@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-353200,대덕전자,20261223,"+31,471",11.16%,"-16,108","-11,921","80,000",200,"{'code': '2', 'text': '상승', 'name': 'RISING'}","722,874"
+353200,대덕전자,20261223,"+31,471",11.21%,"-16,108","-11,921","80,000",200,"{'code': '2', 'text': '상승', 'name': 'RISING'}","722,874"
 353200,대덕전자,20261222,"-70,346",11.09%,"-165,093","+235,600","78,600","-6,800","{'code': '5', 'text': '하락', 'name': 'FALLING'}","794,172"
 353200,대덕전자,20261221,"+86,984",11.29%,"-117,220","+31,074","85,900","1,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","824,115"
 353200,대덕전자,20261218,"+59,668",11.10%,"-4,472","-55,244","84,900",-700,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","742,067"

@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-000720,현대건설,20261223,"-161,445",26.48%,"+368,338","-200,676","92,000","7,800","{'code': '2', 'text': '상승', 'name': 'RISING'}","953,652"
+000720,현대건설,20261223,"-161,445",26.53%,"+368,338","-200,676","92,000","7,800","{'code': '2', 'text': '상승', 'name': 'RISING'}","953,652"
 000720,현대건설,20261222,"+30,090",26.63%,"+27,387","-57,824","83,900",-300,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","273,909"
 000720,현대건설,20261221,"-21,779",26.60%,"+76,721","-53,803","84,300","3,400","{'code': '2', 'text': '상승', 'name': 'RISING'}","422,449"
 000720,현대건설,20261218,"+16,046",26.59%,"+136,793","-142,943","81,200","4,500","{'code': '2', 'text': '상승', 'name': 'RISING'}","530,778"

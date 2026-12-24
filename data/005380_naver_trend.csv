@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-005380,현대차,20261223,"-46,955",23.69%,"+75,087","-23,791","317,000","1,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","955,991"
+005380,현대차,20261223,"-46,955",23.70%,"+75,087","-23,791","317,000","1,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","1,078,047"
 005380,현대차,20261222,"-148,568",23.71%,"+149,708","+5,333","312,000","-2,000","{'code': '5', 'text': '하락', 'name': 'FALLING'}","1,536,074"
 005380,현대차,20261221,"+332,060",23.83%,"+167,470","-486,422","320,000","47,500","{'code': '2', 'text': '상승', 'name': 'RISING'}","2,311,283"
 005380,현대차,20261218,"+36,938",23.63%,"+73,582","-106,517","274,500","9,500","{'code': '2', 'text': '상승', 'name': 'RISING'}","649,515"
