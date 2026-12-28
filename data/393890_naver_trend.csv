@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-393890,더블유씨피,20261224,"+139,806",0.41%,"-472,727","+318,997","3,565",-735,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","2,591,763"
+393890,더블유씨피,20261224,"+139,806",0.05%,"-472,727","+318,997","3,565",-735,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","2,591,763"
 393890,더블유씨피,20261223,"-35,065",0.00%,"-385,082","+461,365","4,290","-1,830","{'code': '4', 'text': '하한', 'name': 'LOWER_LIMIT'}","2,841,393"
 393890,더블유씨피,20261222,"-8,334",0.00%,"-72,808","+81,022","6,170",-540,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","220,148"
 393890,더블유씨피,20261221,"+7,882",0.00%,"-6,725","+1,843","6,780",30,"{'code': '2', 'text': '상승', 'name': 'RISING'}","90,362"
