@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-139480,이마트,20261228,"-9,055",22.62%,"+19,167","-10,199","71,800",-200,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","86,448"
+139480,이마트,20261228,"-9,055",22.60%,"+19,167","-10,199","71,800",-200,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","86,448"
 139480,이마트,20261224,"-10,151",22.66%,"+5,861","+5,094","72,100",200,"{'code': '2', 'text': '상승', 'name': 'RISING'}","52,526"
 139480,이마트,20261223,"+18,147",22.72%,"-4,094","-7,621","72,000","1,500","{'code': '2', 'text': '상승', 'name': 'RISING'}","70,681"
 139480,이마트,20261222,"+13,501",22.67%,"+15,758","-10,946","70,200","1,100","{'code': '2', 'text': '상승', 'name': 'RISING'}","62,686"

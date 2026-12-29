@@ -3,17 +3,17 @@
   "itemCode": "161890",
   "bizdate": "20261228",
   "foreignerPureBuyQuant": "+28,365",
-  "foreignerHoldRatio": "41.77%",
+  "foreignerHoldRatio": "41.71%",
   "organPureBuyQuant": "-31,644",
   "individualPureBuyQuant": "+6,619",
-  "closePrice": "124,000",
-  "compareToPreviousClosePrice": "-5,600",
+  "closePrice": "124,100",
+  "compareToPreviousClosePrice": "-5,500",
   "compareToPreviousPrice": {
    "code": "5",
    "text": "하락",
    "name": "FALLING"
   },
-  "accumulatedTradingVolume": "125,307"
+  "accumulatedTradingVolume": "125,558"
  },
  {
   "itemCode": "161890",

@@ -3,17 +3,17 @@
   "itemCode": "267250",
   "bizdate": "20261228",
   "foreignerPureBuyQuant": "-1,039",
-  "foreignerHoldRatio": "25.49%",
+  "foreignerHoldRatio": "25.51%",
   "organPureBuyQuant": "-1,296",
   "individualPureBuyQuant": "+1,516",
-  "closePrice": "151,800",
-  "compareToPreviousClosePrice": "-3,700",
+  "closePrice": "151,600",
+  "compareToPreviousClosePrice": "-3,900",
   "compareToPreviousPrice": {
    "code": "5",
    "text": "하락",
    "name": "FALLING"
   },
-  "accumulatedTradingVolume": "84,142"
+  "accumulatedTradingVolume": "84,152"
  },
  {
   "itemCode": "267250",

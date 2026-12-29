@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-064400,LG씨엔에스,20261228,"-144,563",7.01%,"+194,021","-45,795","104,100",-700,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","2,161,295"
+064400,LG씨엔에스,20261228,"-144,563",6.99%,"+194,021","-45,795","104,100",-700,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","2,161,295"
 064400,LG씨엔에스,20261224,"+461,736",7.16%,"+338,684","-786,062","104,700","6,800","{'code': '2', 'text': '상승', 'name': 'RISING'}","2,715,000"
 064400,LG씨엔에스,20261223,"+151,115",6.73%,"-32,392","-120,072","97,500",-900,"{'code': '5', 'text': '하락', 'name': 'FALLING'}","1,044,157"
 064400,LG씨엔에스,20261222,"+36,452",6.57%,"+21,140","-53,758","97,100","-1,400","{'code': '5', 'text': '하락', 'name': 'FALLING'}","1,087,627"

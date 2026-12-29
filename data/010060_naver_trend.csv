@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-010060,OCI홀딩스,20261228,"+53,151",15.21%,"+67,643","-121,116","197,300","13,800","{'code': '2', 'text': '상승', 'name': 'RISING'}","306,183"
+010060,OCI홀딩스,20261228,"+53,151",15.71%,"+67,643","-121,116","197,300","13,800","{'code': '2', 'text': '상승', 'name': 'RISING'}","306,183"
 010060,OCI홀딩스,20261224,"-3,313",14.93%,"+15,070","-11,506","183,800","2,100","{'code': '2', 'text': '상승', 'name': 'RISING'}","91,519"
 010060,OCI홀딩스,20261223,"-5,431",15.01%,"+6,746","-1,121","183,600","1,200","{'code': '2', 'text': '상승', 'name': 'RISING'}","68,827"
 010060,OCI홀딩스,20261222,"-6,101",14.95%,"-9,851","+16,096","179,800","-5,400","{'code': '5', 'text': '하락', 'name': 'FALLING'}","59,849"

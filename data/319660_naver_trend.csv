@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-319660,피에스케이,20261228,"+32,467",24.39%,"-12,352","-16,896","82,000","-3,400","{'code': '5', 'text': '하락', 'name': 'FALLING'}","134,631"
+319660,피에스케이,20261228,"+32,467",24.38%,"-12,352","-16,896","82,000","-3,400","{'code': '5', 'text': '하락', 'name': 'FALLING'}","134,631"
 319660,피에스케이,20261224,"+29,251",24.28%,"-46,657","+18,024","85,100","-1,000","{'code': '5', 'text': '하락', 'name': 'FALLING'}","127,706"
 319660,피에스케이,20261223,"+46,909",23.86%,"-74,705","+27,885","86,700","-1,700","{'code': '5', 'text': '하락', 'name': 'FALLING'}","195,835"
 319660,피에스케이,20261222,"+32,102",23.57%,"-88,717","+56,775","87,900","-8,700","{'code': '5', 'text': '하락', 'name': 'FALLING'}","237,630"

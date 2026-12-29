@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-003230,삼양식품,20261228,+137,18.26%,"+9,561","-9,532","1,087,000","3,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","35,676"
+003230,삼양식품,20261228,+137,18.25%,"+9,561","-9,532","1,087,000","3,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","35,679"
 003230,삼양식품,20261224,"-10,750",18.26%,"-11,942","+22,560","1,092,000","-46,000","{'code': '5', 'text': '하락', 'name': 'FALLING'}","51,860"
 003230,삼양식품,20261223,"+3,830",18.54%,+432,"-4,379","1,141,000","28,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","40,220"
 003230,삼양식품,20261222,"-1,200",18.45%,"-4,243","+5,450","1,110,000","-4,000","{'code': '5', 'text': '하락', 'name': 'FALLING'}","22,720"
