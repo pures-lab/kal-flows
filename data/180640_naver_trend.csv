@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-180640,한진칼,20261229,"+4,164",19.79%,"+21,457","-25,673","166,700","4,500","{'code': '2', 'text': '상승', 'name': 'RISING'}","90,447"
+180640,한진칼,20261229,"+4,164",19.80%,"+21,457","-25,673","166,700","4,500","{'code': '2', 'text': '상승', 'name': 'RISING'}","90,447"
 180640,한진칼,20261228,"+29,679",19.78%,"-28,090","-1,382","160,100","-10,800","{'code': '5', 'text': '하락', 'name': 'FALLING'}","136,019"
 180640,한진칼,20261224,+319,19.73%,"+4,668","-4,988","171,000","-2,400","{'code': '5', 'text': '하락', 'name': 'FALLING'}","63,082"
 180640,한진칼,20261223,"+22,705",19.71%,"-15,392","-7,391","173,000","1,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","112,067"

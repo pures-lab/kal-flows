@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-0126Z0,삼성에피스홀딩스,20261229,"-26,272",3.85%,"+14,395","+11,525","455,500","6,500","{'code': '2', 'text': '상승', 'name': 'RISING'}","94,702"
+0126Z0,삼성에피스홀딩스,20261229,"-26,272",3.82%,"+14,395","+11,525","455,500","6,500","{'code': '2', 'text': '상승', 'name': 'RISING'}","94,702"
 0126Z0,삼성에피스홀딩스,20261228,"-9,147",3.96%,"+37,782","-23,816","444,000","32,500","{'code': '2', 'text': '상승', 'name': 'RISING'}","190,399"
 0126Z0,삼성에피스홀딩스,20261224,"-9,216",3.95%,"+13,986","-5,185","410,500","-1,500","{'code': '5', 'text': '하락', 'name': 'FALLING'}","82,904"
 0126Z0,삼성에피스홀딩스,20261223,"-21,572",3.98%,"+17,811","+3,593","412,000","9,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","155,757"

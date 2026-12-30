@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-402340,SK스퀘어,20261229,"+15,131",45.98%,"-5,771","-8,293","708,000","18,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","266,791"
+402340,SK스퀘어,20261229,"+15,131",45.97%,"-5,771","-8,293","708,000","18,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","290,791"
 402340,SK스퀘어,20261228,"-22,924",45.97%,"+12,348","+11,020","684,000","-30,000","{'code': '5', 'text': '하락', 'name': 'FALLING'}","289,471"
 402340,SK스퀘어,20261224,"+48,676",45.99%,"+48,441","-97,024","712,000","18,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","283,619"
 402340,SK스퀘어,20261223,"-20,063",45.93%,"+21,285","-1,845","698,000","7,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","362,158"

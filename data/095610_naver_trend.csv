@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-095610,테스,20261229,"-143,021",7.91%,"+57,748","+84,653","104,000","-3,100","{'code': '5', 'text': '하락', 'name': 'FALLING'}","335,528"
+095610,테스,20261229,"-143,021",7.49%,"+57,748","+84,653","104,000","-3,100","{'code': '5', 'text': '하락', 'name': 'FALLING'}","335,528"
 095610,테스,20261228,"-2,447",8.66%,"-7,352","+11,092","104,600","-5,700","{'code': '5', 'text': '하락', 'name': 'FALLING'}","236,934"
 095610,테스,20261224,"-76,124",8.17%,"+97,517","-20,762","109,800","5,400","{'code': '2', 'text': '상승', 'name': 'RISING'}","219,911"
 095610,테스,20261223,"-28,692",8.57%,+898,"+26,912","105,300","2,400","{'code': '2', 'text': '상승', 'name': 'RISING'}","269,017"

@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-010950,S-Oil,20261229,"+1,583",81.02%,"+17,872","-18,500","98,300","2,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","113,111"
+010950,S-Oil,20261229,"+1,583",81.04%,"+17,872","-18,500","98,300","2,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","113,111"
 010950,S-Oil,20261228,"-8,638",81.02%,"+25,766","-15,536","96,700","1,400","{'code': '2', 'text': '상승', 'name': 'RISING'}","135,298"
 010950,S-Oil,20261224,"+10,913",81.03%,"-19,069","+8,643","95,200","-1,400","{'code': '5', 'text': '하락', 'name': 'FALLING'}","127,689"
 010950,S-Oil,20261223,"-14,754",81.03%,"+33,236","-20,135","96,500","3,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","174,088"

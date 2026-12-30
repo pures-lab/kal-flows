@@ -1,5 +1,5 @@
 ﻿itemCode,name,bizdate,foreignerPureBuyQuant,foreignerHoldRatio,organPureBuyQuant,individualPureBuyQuant,closePrice,compareToPreviousClosePrice,compareToPreviousPrice,accumulatedTradingVolume
-051910,LG화학,20261229,"-3,273",36.01%,"+46,336","-41,591","279,000","11,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","150,697"
+051910,LG화학,20261229,"-3,273",36.05%,"+46,336","-41,591","279,000","11,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","150,697"
 051910,LG화학,20261228,"-7,107",36.02%,"+35,222","-26,204","266,000","4,000","{'code': '2', 'text': '상승', 'name': 'RISING'}","144,213"
 051910,LG화학,20261224,"+2,361",36.02%,"+5,475","-7,892","262,000","-3,000","{'code': '5', 'text': '하락', 'name': 'FALLING'}","90,989"
 051910,LG화학,20261223,"-3,266",36.00%,"+3,750",-163,"265,000","-1,500","{'code': '5', 'text': '하락', 'name': 'FALLING'}","103,319"
